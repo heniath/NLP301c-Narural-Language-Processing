@@ -1,0 +1,3095 @@
+[Word Embeddings] (Choose 1 answer)
+Discrete representation, aka integerized words
+
+A. pre-cursor to words as vectors
+B. distributed word representations
+C. advantages of distributed word representations
+D. notion of context as meaning
+|||
+Answer: A. pre-cursor to words as vectors
+
+Explanation: Discrete (integerized) word representations map each word to a distinct index or one-hot symbol without capturing semantic similarity, serving as the precursor to dense distributed word vectors (embeddings).
+Exams: FA 2024 - FE, SU 2024 - TE1, SP 2024 - RE, SU 2023 - TE2
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+What does 'discourse' refer to in the study of language?
+
+A. the vocabulary of a text
+B. the structure, organisation and layout of a text
+C. the meaning behind the vocabulary of a text
+D. the mode of a text
+|||
+Answer: B. the structure, organisation and layout of a text
+
+Explanation: In language study, discourse examines how language operates above the sentence level, focusing on the overall structure, organisation, coherence, and layout of a text. By contrast, vocabulary corresponds to lexis and word meaning corresponds to semantics.
+Exams: SP 2026 - FE, FA 2024 - FE, SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following includes major tasks of NLP?
+
+A. Automatic Summarization
+B. Discourse Analysis
+C. Machine Translation
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: Automatic Summarization, Discourse Analysis, and Machine Translation are all major core tasks within Natural Language Processing. Therefore, all of the listed options apply.
+Exams: SP 2026 - FE, SU 2024 - TE1, SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+What are the approaches of NLP?
+
+A. Morphological and Lexical Analysis, Syntactic Analysis, Semantic Analysis, Discourse Integration, Pragmatic Analysis
+B. Symbolic, Statistical, Connectionist and Hybrid
+C. Machine Learning, Deep Learning & AI
+D. None of the others
+|||
+Answer: B. Symbolic, Statistical, Connectionist and Hybrid
+
+Explanation: NLP methodologies are traditionally categorized into symbolic (rule-based), statistical (probabilistic), connectionist (neural network-based), and hybrid approaches. In contrast, morphological, syntactic, semantic, discourse, and pragmatic analysis are the linguistic processing levels or phases of NLP rather than its approaches.
+Exams: SP 2026 - FE, SU 2024 - TE1, SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+The words 'there' and 'their' causes which of the following type of ambiguity?
+
+A. Syntactic
+B. Semantic
+C. Phonological
+D. Pragmatic
+|||
+Answer: C. Phonological
+
+Explanation: 'There' and 'their' are homophones with identical pronunciations, which creates phonological ambiguity when spoken aloud without visual spelling cues.
+Exams: FA 2024 - FE, SU 2024 - TE1, SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+The collection of documents, required for text analysis is known as ____________
+
+A. Dictionary
+B. Lexicon
+C. Corpus
+D. Stemming
+|||
+Answer: C. Corpus
+
+Explanation: A corpus is a structured collection of written or spoken documents assembled for linguistic research and text analysis. By contrast, a lexicon or dictionary stores vocabulary items, and stemming is a text-normalization technique.
+Exams: FA 2024 - FE, SP 2024 - RE, SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+What is corpus?
+
+A. A corpus is collection of Parameters and arguments
+B. Corpus is a large collection of written text belonging to a particular language
+C. It refers to a situation where the context of a phrase gives it multiple interpretation
+D. All of the others.
+|||
+Answer: B. Corpus is a large collection of written text belonging to a particular language
+
+Explanation: In NLP and linguistics, a corpus is a large, structured collection of written or spoken texts belonging to a particular language, used for linguistic analysis and training statistical or machine learning models.
+Exams: SU 2024 - TE1, SP 2024 - RE, SU 2023 - TE2
+===
+[Speech & Audio] (Choose 1 answer)
+Speech Segmentation is a subtask of Speech Recognition.
+
+A. TRUE
+B. FALSE
+|||
+Answer: A. TRUE
+
+Explanation: Speech segmentation separates a continuous audio clip of speech into discrete words, syllables, or phonemes. It is a subtask of speech recognition and is typically grouped with it in NLP tasks.
+Exams: SP 2026 - FE, SU 2024 - TE1, SP 2024 - FE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+What is 'indefinite noun phrases' in reference phenomena?
+
+A. Introduces entities that are new to the hearer into the discourse context
+B. Introduces entities that are previous or old to the hearer into the discourse context
+C. Entities that accept the irregular pharses
+D. Entities that accept the regular pharses
+|||
+Answer: A. Introduces entities that are new to the hearer into the discourse context
+
+Explanation: In discourse reference phenomena, indefinite noun phrases (e.g., "a dog", "some books") introduce entities that are new to the hearer into the discourse context, whereas definite noun phrases refer to entities already known or previously mentioned.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+What Can Be Called As "The Knowledge Of What Has Been Said Earlier"
+
+A. Situational Context
+B. Background Knowledge
+C. Co-Textual Context
+D. Operational Knowledge
+|||
+Answer: C. Co-Textual Context
+
+Explanation: Co-textual context (co-text) refers to the linguistic context of the surrounding discourse itself—specifically, what has been said or written earlier in the conversation or text. By contrast, situational context concerns the physical setting, and background knowledge covers shared cultural or interpersonal knowledge.
+Exams: FA 2024 - FE, SP 2024 - RE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+The reference to an entity that has been previously introduced into the sentence is called as _________.
+
+A. discourse
+B. anaphora
+C. co refer
+D. referent
+|||
+Answer: B. anaphora
+
+Explanation: Anaphora is the linguistic phenomenon of referring back to an entity (the antecedent) that has already been introduced earlier in the sentence or discourse.
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+Given a sentence or larger chunk of text, determine which words ("mentions") refer to the same objects ("entities")
+
+A. Anaphora Resolution
+B. Coreference Resolution
+C. Noun Resolution
+D. Pronoun Resolution
+|||
+Answer: B. Coreference Resolution
+
+Explanation: Coreference resolution is the NLP task of identifying all expressions (mentions) in a text that refer to the same entity. While anaphora resolution focuses specifically on resolving anaphors to antecedents, coreference resolution groups all mentions referring to the same object.
+Exams: SP 2024 - FE, SU 2023 - TE2
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+"He doesn't know" is an example of __________ type of deixis
+
+A. Personal
+B. Time
+C. Social
+D. Space
+|||
+Answer: A. Personal
+
+Explanation: Personal deixis uses personal pronouns (like 'I', 'you', 'he', 'she') to point to participants or people in a discourse context; here 'He' is a personal deictic expression.
+Exams: SP 2024 - RE, SU 2023 - TE2
+===
+[HMM & POS Tagging] (Choose 1 answer)
+How does the state of the process is described in HMM?
+
+A. Literal
+B. Single random variable
+C. Single discrete random variable
+D. None of the mentioned
+|||
+Answer: C. Single discrete random variable
+
+Explanation: In a Hidden Markov Model (HMM), the hidden state of the process at each time step is represented by a single discrete random variable whose possible values correspond to the finite set of states in the system.
+Exams: SP 2026 - FE, FA 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Rule-based POS taggers doesnt possess which of the following properties
+
+A. The rules in Rule-based POS tagging are built auto
+B. These taggers are knowledge-driven taggers
+C. These taggers are consist of many hand written rules
+D. The information is coded in the form of rules.
+|||
+Answer: A. The rules in Rule-based POS tagging are built auto
+
+Explanation: Traditional rule-based POS taggers are knowledge-driven systems whose linguistic rules are manually crafted by human experts rather than built automatically. Therefore, claiming the rules are built automatically contradicts the defining properties of rule-based POS taggers.
+Exams: FA 2024 - FE, SU 2024 - TE1
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Which of the following is not an algorithm for decoding convolution codes?
+
+A. Viterbi algorithm
+B. Stack algorithm
+C. Fano's sequential coding
+D. Ant colony optimization
+|||
+Answer: D. Ant colony optimization
+
+Explanation: The Viterbi algorithm, the stack algorithm, and Fano's sequential decoding algorithm are all classic algorithms for decoding convolutional codes. Ant colony optimization is a general metaheuristic optimization technique rather than a convolutional code decoding algorithm.
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Markov chains can have more than one invariant distribution.
+
+A. True
+B. False
+|||
+Answer: A. True
+
+Explanation: A Markov chain can have multiple invariant (stationary) distributions when it is reducible and contains more than one closed communicating class. Any convex combination of the stationary distributions of separate closed classes is also invariant.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+In a corpus of N documents, one document is randomly picked. The document contains a total of T terms and the term "data" appears K times.
+What is the correct value for the product of TF (term frequency) and IDF (inverse-document-frequency), if the term "data" appears in approximately one-third of the total documents?
+
+A. KT * Log(3)
+B. K * Log(3) / T
+C. T * Log(3) / K
+D. Log(3) / KT
+|||
+Answer: B. K * Log(3) / T
+
+Explanation: Term frequency is normalized as TF = K / T (occurrences of the term divided by total terms in the document), and inverse document frequency is IDF = Log(N / (N / 3)) = Log(3). Multiplying TF and IDF yields K * Log(3) / T.
+Exams: FA 2024 - FE, SU 2024 - TE1
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+You created a document term matrix on the input data of 20K documents for a Machine learning model. Which of the following can be used to reduce the dimensions of data?
+1. Keyword Normalization
+2. Latent Semantic Indexing
+3. Latent Dirichlet Allocation
+
+A. only 1
+B. 2, 3
+C. 1, 3
+D. 1, 2, 3
+|||
+Answer: D. 1, 2, 3
+
+Explanation: All three techniques reduce the dimensionality of a document-term matrix: keyword normalization collapses word variants to shrink vocabulary size, LSI projects terms/documents into a lower-dimensional latent space via SVD, and LDA represents documents as distributions over a smaller set of topics.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+Which of the following models can be used for the purpose of document similarity?
+
+A. Training a word 2 vector model on the corpus that learns context present in the document
+B. Training a bag of words model that learns occurrence of words in the document
+C. Creating a document-term matrix and using cosine similarity for each document
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: All three approaches can be used to compute document similarity: Word2Vec embeddings capture semantic context, Bag of Words captures word occurrence vectors, and a document-term matrix paired with cosine similarity directly measures vector overlap between documents.
+Exams: SP 2024 - FE, SU 2023 - TE2
+===
+[Language Models & N-grams] (Choose 1 answer)
+Which of the following smoothing techniques assigns too much probability to unseen events?
+
+A. Add-1 smoothing
+B. Add-k smoothing
+C. Witten-Bell smoothing
+D. Good-Turing smoothing
+|||
+Answer: A. Add-1 smoothing
+
+Explanation: Add-1 (Laplace) smoothing adds a full count of 1 to every possible n-gram, which steals excessive probability mass from observed events and assigns too much probability to unseen events when the vocabulary is large. Techniques like Add-k, Witten-Bell, and Good-Turing were designed to reduce this over-allocation.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[Machine Translation & Seq2Seq] (Choose 1 answer)
+What is Machine Translation?
+
+A. Converts one human language to another
+B. Converts human language to machine language
+C. Converts any human language to English
+D. Converts Machine language to human language
+|||
+Answer: A. Converts one human language to another
+
+Explanation: Machine Translation (MT) is the NLP task of automatically translating text or speech from one natural (human) language into another human language.
+Exams: SP 2024 - FE, SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+Computer vs computational is an example of _______ morphology.
+
+A. Inflectional
+B. Derivational
+C. Cliticization
+D. All of the others
+|||
+Answer: B. Derivational
+
+Explanation: Derivational morphology creates new words (lexemes) and often changes their grammatical category, as seen in moving between the noun 'computer' and the adjective 'computational'. Inflectional morphology only marks grammatical variants like plural or tense without changing word class.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+Finite State Transducer is an advanced version of _________ and is used to represent the lexicon computationally.
+
+A. FST
+B. FSA
+C. DAWG
+D. Stemmer Algorithm
+|||
+Answer: B. FSA
+
+Explanation: A Finite State Transducer (FST) extends a Finite State Automaton (FSA) by associating output symbols with state transitions so it can map between input and output tapes (such as surface and lexical forms). This makes FSTs widely used for representing lexicons and morphological rules computationally.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+____________ also converts a word to its root form.
+
+A. Rooting
+B. Dreaming
+C. Steaming
+D. Lemmatization
+|||
+Answer: D. Lemmatization
+
+Explanation: Like stemming, lemmatization reduces inflected words to their base or dictionary root form (lemma) using vocabulary and morphological analysis. The other choices (Rooting, Dreaming, and Steaming) are invalid distractors.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+Lexicon, orthographic rules and spelling variations are the components of _________.
+
+A. FST
+B. FSA
+C. Two-level morphology
+D. Stemmer Algorithm
+|||
+Answer: C. Two-level morphology
+
+Explanation: Two-level morphology models word structure by mapping between lexical and surface representations using a lexicon, orthographic rules, and spelling variations (which can then be implemented using finite-state transducers).
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+Morphemes that cannot stand alone and are typically attached to another to become a meaningful word is called,
+
+A. Free morphemes
+B. Bound morphemes
+C. Derived morphemes
+D. Lexical morphemes
+|||
+Answer: B. Bound morphemes
+
+Explanation: Bound morphemes (such as prefixes and suffixes like "un-" or "-ed") cannot stand alone as independent words and must be attached to another morpheme to form a meaningful word. In contrast, free morphemes can stand alone.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+_______ is the type of morphology that changes the word category and affects the meaning.
+
+A. Inflectional
+B. Derivational
+C. Cliticization
+D. All of the others
+|||
+Answer: B. Derivational
+
+Explanation: Derivational morphology forms new lexemes by attaching affixes that often change a word's part of speech and core meaning (e.g., 'teach' to 'teacher'). In contrast, inflectional morphology marks grammatical features without changing word class, and cliticization attaches syntactic clitics to host words.
+Exams: SP 2024 - FE, SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+In the English language inflectional morphemes can be __________
+
+A. Prefixes, Suffixes and Infixes
+B. Suffixes only
+C. Infixes Only
+|||
+Answer: B. Suffixes only
+
+Explanation: In English, all inflectional morphemes (such as plural -s, past tense -ed, progressive -ing, and comparative -er) are attached exclusively as suffixes. Prefixes in English are derivational rather than inflectional.
+Exams: SP 2024 - FE, SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+What is morphology?
+
+A. The study of the rules governing the sounds that form words
+B. The study of the rules governing sentence formation
+C. The study of the rules governing word formation
+D. The study of the rules governing sounds
+|||
+Answer: C. The study of the rules governing word formation
+
+Explanation: Morphology is the subfield of linguistics concerned with the internal structure of words and the rules governing word formation from morphemes. Sentence formation belongs to syntax, while speech sounds belong to phonetics and phonology.
+Exams: SP 2024 - FE, SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which Among The Following Is Important Component Of Natural Language Processig?
+
+A. Representation
+B. Description
+C. Exposition
+D. Narration
+|||
+Answer: A. Representation
+
+Explanation: Representation (how words, syntax, and semantic meaning are encoded for computation) is a core component of Natural Language Processing, whereas description, exposition, and narration are rhetorical modes of writing rather than NLP components.
+Exams: SP 2026 - FE, SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following is not a learning approach for QA system
+
+A. Unsupervised approach
+B. Supervised approach
+C. Knowledge based approach
+D. Sense disambiguation approach
+|||
+Answer: D. Sense disambiguation approach
+
+Explanation: Question Answering (QA) systems commonly use supervised, unsupervised, or knowledge-based approaches to retrieve and generate answers. Word sense disambiguation is a separate NLP task for resolving lexical ambiguity rather than a learning approach for QA systems.
+Exams: SP 2026 - FE, SU 2024 - TE1
+===
+[NLP Fundamentals] (Choose 1 answer)
+What kind of ambiguities are faced by NLP?
+
+A. Lexical and syntactical
+B. NLP does not face any ambiguity
+C. Semantical, discourse and Pragmatic
+D. Both a & c
+|||
+Answer: D. Both a & c
+
+Explanation: Natural language processing faces ambiguity across all levels of linguistic analysis, including lexical (word sense), syntactic (parse structure), semantic (meaning), discourse (coreference), and pragmatic (context-dependent intent) ambiguities. Therefore, both A and C are correct.
+Exams: SP 2026 - FE, SU 2024 - TE1
+===
+[NLP Fundamentals] (Choose 1 answer)
+Statistical Approach is also called_____________.
+
+A. Corpus Based Approach
+B. Rule Based Approach
+C. CNN
+D. K- nearest
+|||
+Answer: A. Corpus Based Approach
+
+Explanation: The statistical approach to NLP is also called the corpus-based approach because it learns probabilistic language patterns directly from large collections of text (corpora) rather than relying on manually crafted rules.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+How to implement NLP?
+
+A. Machine Learning & Statistical Inference.
+B. Machine Learning & AI
+C. Deep Learning
+D. Python & R
+|||
+Answer: A. Machine Learning & Statistical Inference.
+
+Explanation: Modern NLP systems are primarily implemented using machine learning and statistical inference to automatically learn linguistic patterns and make probabilistic predictions from text data. Python and R are merely implementation languages, while deep learning is a single subfield of machine learning.
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+History of Natural Language Processing does not include
+
+A. Automata Theory
+B. Compression Algorithms
+C. CFG by Chomsky
+D. Predicate and First Order Logic
+|||
+Answer: B. Compression Algorithms
+
+Explanation: The historical foundations of NLP grew out of automata theory, Chomsky's context-free grammars (CFG), and formal logic (predicate and first-order logic). Compression algorithms belong to data encoding and storage rather than the core historical milestones of NLP.
+Exams: FA 2024 - FE, SU 2024 - TE1
+===
+[NLP Fundamentals] (Choose 1 answer)
+What is Natural Language Processing good for?
+
+A. Summarize blocks of text
+B. Automatically generate keyword tags
+C. Identify the type of entity extracted
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: Natural Language Processing supports a broad range of tasks including text summarization, automatic keyword tagging, and named entity recognition (identifying entity types), so all listed options are correct.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Natural language processing is divided into the two subfields of
+
+A. symbolic and numeric
+B. algorithmic and heuristic
+C. time and motion
+D. understanding and generation
+|||
+Answer: D. understanding and generation
+
+Explanation: Natural Language Processing is classically divided into two primary subfields: Natural Language Understanding (NLU), which interprets human language, and Natural Language Generation (NLG), which produces human-readable text.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+P(rolling an even number or a prime number) on a die
+
+A. 5/6
+B. 1/6
+C. 1/3
+D. 2/3
+|||
+Answer: A. 5/6
+
+Explanation: On a standard six-sided die, the even numbers are {2, 4, 6} and the prime numbers are {2, 3, 5}. Their union is {2, 3, 4, 5, 6}, giving a probability of 5/6 (or 3/6 + 3/6 - 1/6 = 5/6).
+Exams: SU 2024 - TE1, SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following component of NLP?
+
+A. Pragmatic analysis
+B. Entity extraction
+C. Syntactic analysis
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: NLP comprises multiple processing components and tasks, including syntactic analysis (parsing grammatical structure), pragmatic analysis (interpreting contextual meaning), and entity extraction (identifying named entities). Thus, all listed options are components of NLP.
+Exams: SU 2024 - TE1, SP 2024 - RE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+Interconnected simulated neurons
+Input layer (w. one input per feature), one or more hiddenlayers and a output layer (w. one output per target variable)
+
+A. What needs to be chosen?
+B. Feedforeword network
+C. Neural network
+D. Recurrent network
+|||
+Answer: C. Neural network
+
+Explanation: A neural network consists of interconnected simulated neurons arranged into an input layer (one node per feature), one or more hidden layers, and an output layer (one node per target variable). Feedforward and recurrent networks are more specific subtypes defined by whether their connections are acyclic or include feedback loops.
+Exams: SP 2026 - FE, SU 2024 - TE1
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+The more hidden layers a neural network has, the better it can predict desired outputs for new inputs that it was not trained with.
+
+A. True
+B. False
+|||
+Answer: B. False
+
+Explanation: Adding more hidden layers increases model capacity, which can cause overfitting to the training data and hurt generalization on unseen inputs, as well as make optimization harder (e.g., vanishing gradients). Therefore, deeper networks do not automatically predict better on new inputs.
+Exams: SP 2024 - FE, SU 2023 - TE2
+===
+[Regular Expressions & Tokenization] (Select 2)
+Which of the following is an advantage of normalizing a word?
+
+A. It helps in reducing the randomness in the word
+B. It increases the false negatives
+C. It reduces the dimensionality of the input
+D. All of the others
+|||
+Answer: A. It helps in reducing the randomness in the word
+Answer: C. It reduces the dimensionality of the input
+
+Explanation: Word normalization maps surface variants (such as different cases, spellings, or inflections) to a canonical form, which reduces randomness/variation in the text and shrinks vocabulary size to lower input dimensionality. Increasing false negatives would be a drawback rather than an advantage.
+Exams: SP 2026 - FE, SP 2024 - RE
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+In NLP, The process of converting a sentence or paragraph into tokens is referred to as Stemming
+
+A. True
+B. False
+|||
+Answer: B. False
+
+Explanation: Converting a sentence or paragraph into individual tokens is called tokenization, not stemming. Stemming is the separate process of reducing inflected or derived words to their root or stem form.
+Exams: SP 2024 - RE, SU 2023 - TE2
+===
+[Semantics] (Choose 1 answer)
+How to use WordNet to measure semantic relatedness between words:
+
+A. Measure the shortest path between two words on WordNet
+B. Count the number of shared parent nodes
+C. Measure the difference between their depths in WordNet
+D. Measure the difference between the size of child nodes they have
+|||
+Answer: A. Measure the shortest path between two words on WordNet
+
+Explanation: Path-based semantic similarity in WordNet measures relatedness using the shortest path connecting two word senses in its hypernym/hyponym hierarchy. Shorter path distances indicate closer semantic similarity, whereas comparing only node depths or child counts ignores where the words sit relative to each other in the taxonomy.
+Exams: SP 2026 - FE, SP 2024 - RE
+===
+[Semantics] (Choose 1 answer)
+Which of the following is not correct with respect to levels of semantic analysis?
+
+A. Word level
+B. Character level
+C. Sentence level
+D. Utterance level
+|||
+Answer: B. Character level
+
+Explanation: Semantic analysis studies meaning at the word, sentence, and utterance levels. Individual characters do not carry semantic meaning on their own, so character level is not a level of semantic analysis.
+Exams: FA 2024 - FE, SU 2024 - TE1
+===
+[Semantics] (Choose 1 answer)
+Which of the following technique is used to remove semantic ambiguity?
+
+A. Fuzzy Logic
+B. Shallow Semantic Analysis
+C. Syntactic analysis
+D. Word Sense Disambiguation
+|||
+Answer: D. Word Sense Disambiguation
+
+Explanation: Word Sense Disambiguation (WSD) resolves semantic (lexical) ambiguity by determining which specific sense of a polysemous word is intended based on its surrounding context. Syntactic analysis resolves structural grammar rather than word meaning, and fuzzy logic or shallow semantic analysis do not specifically target sense disambiguation.
+Exams: FA 2024 - FE, SP 2024 - RE
+===
+[Semantics] (Choose 1 answer)
+"The car hit the pole while it was moving." what type of ambiguity exists in above sentence?
+
+A. Semantic
+B. Syntactic
+C. Lexical
+D. Pragmatic
+|||
+Answer: A. Semantic
+
+Explanation: This sentence exhibits semantic ambiguity because the pronoun "it" yields two distinct meaning interpretations—either the car was moving when it hit the pole, or the pole was moving when the car hit it.
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[Semantics] (Choose 1 answer)
+When we encounter two or more words with the same form and related meanings, we have what is known as __________.
+
+A. Hyponymy
+B. Polysemy
+C. Homonyms
+D. Source
+|||
+Answer: B. Polysemy
+
+Explanation: Polysemy refers to a single word form having two or more related meanings (e.g., "head" of a body vs. "head" of a department). In contrast, homonyms share the same form with unrelated meanings, and hyponymy describes hierarchical "is-a" inclusion relationships.
+Exams: SU 2024 - TE1, SP 2024 - RE
+===
+[Syntax & Parsing] (Choose 1 answer)
+What is Syntax Analysis?
+
+A. This only abstracts the dictionary meaning or the real meaning from the given context.
+B. This component transfers linear sequences of words into structures. It shows how the words are associated with each other.
+C. It deals with the overall communicative and social content and its effect on interpretation. It means abstracting or deriving the meaningful use of language in situations.
+D. It focuses about the proper ordering of words which can affect its meaning. This involves analysis of the words in a sentence by following the grammatical structure of the sentence. The words are transformed into the structure to show how the words are related to each other.
+|||
+Answer: D. It focuses about the proper ordering of words which can affect its meaning. This involves analysis of the words in a sentence by following the grammatical structure of the sentence. The words are transformed into the structure to show how the words are related to each other.
+
+Explanation: Syntax analysis (parsing) examines proper word ordering and grammatical rules to transform a sentence into a structured representation showing how its words relate to each other. In contrast, option A defines semantic analysis and option C defines pragmatic analysis.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Syntax & Parsing] (Choose 1 answer)
+___________ is the process of extracting phrases from unstructured text and more structure to it.
+
+A. Rooting
+B. Chunking
+C. Steaming
+D. Lemmatization
+|||
+Answer: B. Chunking
+
+Explanation: Chunking (shallow parsing) groups tagged tokens into meaningful phrases such as noun phrases or verb phrases, adding syntactic structure to unstructured text. Stemming and lemmatization only normalize individual words to their base forms rather than extracting phrases.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Syntax & Parsing] (Choose 1 answer)
+Consider the language L = {a^nb^nc^m | m, n >=0}. Which of the following strings are in L?
+
+A. abbc
+B. ab
+C. aabc
+D. abbcc
+|||
+Answer: B. ab
+
+Explanation: Strings in L = {a^n b^n c^m | m, n >= 0} must have an equal number of a's and b's followed by zero or more c's. Only "ab" satisfies this condition with n = 1 and m = 0, whereas the other options have unequal counts of a's and b's.
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[Syntax & Parsing] (Choose 1 answer)
+"He was running quickly into the stadium". What type of phrase is this?
+
+A. Noun phrase
+B. Verb phrase
+C. Prepositional phrase
+D. Adjectival phrase
+|||
+Answer: B. Verb phrase
+
+Explanation: The predicate 'was running quickly into the stadium' is headed by the verb group 'was running' along with its adverbial and prepositional modifiers, making it a verb phrase.
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[Syntax & Parsing] (Choose 1 answer)
+Which is NOT a conjunction?
+
+A. but
+B. and
+C. or
+D. that
+|||
+Answer: D. that
+
+Explanation: "But", "and", and "or" are coordinating conjunctions used to join words or clauses. "That" primarily functions as a demonstrative pronoun/determiner or relative pronoun/complementizer rather than a coordinating conjunction.
+Exams: SU 2024 - TE1, SP 2024 - FE
+===
+[Syntax & Parsing] (Choose 1 answer)
+___________ is a phrase whose head is a noun or a pronoun, optionally accompanied by a set of modifiers.
+
+A. Pronoun Phrase
+B. Adverb Phrase
+C. Noun Phrase
+D. Proposition Phrase
+|||
+Answer: C. Noun Phrase
+
+Explanation: A noun phrase (NP) is a syntactic phrase headed by a noun or pronoun and optionally accompanied by modifiers such as determiners, adjectives, or prepositional phrases. It functions as a subject, object, or complement within a sentence.
+Exams: SP 2024 - FE, SP 2024 - RE
+===
+[Syntax & Parsing] (Choose 1 answer)
+____________ is also known as shallow parsing.
+
+A. Rooting
+B. Chunking
+C. Steaming
+D. Lemmatization
+|||
+Answer: B. Chunking
+
+Explanation: Chunking (shallow parsing) groups tokens into flat, non-overlapping syntactic phrases such as noun phrases or verb phrases without building a full hierarchical parse tree. Stemming and lemmatization are morphological word-normalization techniques rather than parsing methods.
+Exams: SP 2024 - RE, SU 2023 - TE2
+===
+[Text Classification] (Choose 1 answer)
+What is the right order for a text classification model components?
+1. Text cleaning
+2. Text annotation
+3. Gradient descent
+4. Model tuning
+5. Text to predictors
+
+A. 12345
+B. 13425
+C. 12534
+D. 13452
+|||
+Answer: C. 12534
+
+Explanation: In a supervised text classification workflow, raw text is first cleaned (1) and annotated with labels (2), then converted into numerical feature predictors (5) before training via optimization such as gradient descent (3) and finally tuning model hyperparameters (4).
+Exams: FA 2024 - FE, SU 2023 - TE2
+===
+[Text Classification] (Choose 1 answer)
+Suppose you have the following training data for Naive Bayes:
+I liked the dish [LABEL = POS]
+I disliked the dish because it contains sugar [LABEL = NEG]
+Really tasty dish [LABEL = POS]
+What is the unsmoothed Maximum Likelihood Estimate (MLE) of P(POS) for this data?
+
+A. 1/2
+B. 1/3
+C. 2/3
+D. 1
+|||
+Answer: C. 2/3
+
+Explanation: The unsmoothed MLE for a class prior P(c) is the number of training documents with label c divided by the total number of documents. Here, 2 out of 3 documents have LABEL = POS, giving P(POS) = 2/3.
+Exams: SU 2024 - TE1, SP 2024 - RE
+===
+[Text Classification] (Choose 1 answer)
+Dictionary-based sentiment analysis is a computational approach relies on a pre-defined list (or dictionary) of sentiment-laden words.
+
+A. probability model.
+B. a pre-defined list of sentiment-laden words.
+C. CRF
+D. HMM
+|||
+Answer: B. a pre-defined list of sentiment-laden words.
+
+Explanation: Dictionary-based (lexicon-based) sentiment analysis classifies text polarity by looking up words in a pre-defined lexicon of sentiment-laden terms and their polarity scores. Unlike HMMs, CRFs, or statistical probability models, it relies directly on this curated word list.
+Exams: SP 2024 - RE, SU 2023 - TE2
+===
+[Word Embeddings] (Choose 1 answer)
+Which of the following statement is(are) true for Word2Vec model?
+
+A. The architecture of word2vec consists of only two layers - continuous bag of words and skip-gram model
+B. Continuous bag of word (CBOW) is a Recurrent Neural Network model
+C. Both CBOW and Skip-gram are shallow neural network models
+D. All of the others
+|||
+Answer: C. Both CBOW and Skip-gram are shallow neural network models
+
+Explanation: Word2Vec comprises two distinct shallow feedforward neural network architectures—CBOW and Skip-gram—each with a single hidden projection layer rather than recurrent layers. CBOW and Skip-gram are separate model variants, not two layers of one architecture.
+Exams: SP 2026 - FE, SP 2024 - FE
+===
+[Word Embeddings] (Choose 1 answer)
+Word embeddings capture multiple dimensions of data and are represented as vectors
+
+A. True
+B. False
+|||
+Answer: A. True
+
+Explanation: Word embeddings map words into dense, continuous, multi-dimensional vector spaces where each dimension encodes latent semantic and syntactic features.
+Exams: SP 2026 - FE, SU 2023 - TE2
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+___________ means a sense of the context. The meaning of any single sentence which depends upon those sentences. It also considers the meaning of the following sentence.
+
+A. Discourse
+B. Semantic Analysis
+C. Lexical Analysis
+D. Pragmatic Analysis
+|||
+Answer: A. Discourse
+
+Explanation: Discourse integration (discourse analysis) captures cross-sentence context, ensuring that the interpretation of any single sentence accounts for preceding sentences and informs the meaning of following sentences.
+Exams: SP 2026 - FE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+Which of the following is an NLP task that involves determining all referring expressions that point to the same real-world entity?
+
+A. Coreference resolution
+B. Named entity recognition
+C. Information extraction
+D. All of the others
+|||
+Answer: A. Coreference resolution
+
+Explanation: Coreference resolution is the NLP task of identifying all referring expressions (mentions) in a text that refer to the same real-world entity. In contrast, named entity recognition locates and classifies named entities, and information extraction is a broader task for extracting structured facts.
+Exams: SP 2026 - FE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+What Pragmatic Analysis does?
+
+A. This component transfers linear sequences of words into structures.
+B. This only abstracts the dictionary meaning or the real meaning from the given context.
+C. This component transfers linear sequences of words into structures. It shows how the words are associated with each other.
+D. It deals with the overall communicative and social content and its effect on interpretation. It means abstracting or deriving the meaningful use of language in situations.
+|||
+Answer: D. It deals with the overall communicative and social content and its effect on interpretation. It means abstracting or deriving the meaningful use of language in situations.
+
+Explanation: Pragmatic analysis examines the communicative and social context of language to derive intended meaning in real-world situations. In contrast, options A and C describe syntactic analysis, while option B describes semantic analysis.
+Exams: FA 2024 - FE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+______________ refers to a sense of context, where a sentence's meaning depends on preceding sentences and also takes into account the meaning of the following sentence.
+
+A. Discourse
+B. Semantic Analysis
+C. Lexical Analysis
+D. Pragmatic Analysis
+|||
+Answer: A. Discourse
+
+Explanation: Discourse analysis examines language beyond individual sentences, capturing how a sentence's meaning depends on preceding sentences and influences the interpretation of following ones.
+Exams: FA 2024 - FE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+__________ concerns how the immediately preceding sentences affect the interpretation of the next sentence
+
+A. Pragmatics
+B. Syntax
+C. Discourse
+D. Semantics
+|||
+Answer: C. Discourse
+
+Explanation: Discourse analysis examines text beyond individual sentences, focusing on how preceding sentences shape the interpretation of subsequent ones (such as resolving pronouns and maintaining coherence).
+Exams: SP 2024 - FE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+____________ ambiguity refers to a situation where the context of a phrase gives it multiple interpretation
+
+A. Pragmatic
+B. Anaphoric
+C. Discourse
+D. Cataphoric
+|||
+Answer: A. Pragmatic
+
+Explanation: Pragmatic ambiguity occurs when the context in which a phrase or utterance is used allows multiple interpretations of the speaker's intended meaning. In contrast, anaphoric and cataphoric ambiguities specifically involve resolving reference to earlier or later expressions.
+Exams: SP 2024 - RE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+What pragmatic ambiguity refers?
+
+A. It refers to a situation where the context of a phrase gives it multiple interpretation
+B. It refers to Statistical analysis
+C. It refers to only Misinterpreted words
+D. All of the others
+|||
+Answer: A. It refers to a situation where the context of a phrase gives it multiple interpretation
+
+Explanation: Pragmatic ambiguity arises when the surrounding discourse or situational context allows a phrase or utterance to carry multiple interpretations. Pragmatics focuses specifically on how context determines intended meaning beyond literal semantics.
+Exams: SP 2024 - RE
+===
+[Discourse & Pragmatics] (Choose 1 answer)
+_____________ deals with the overall communicative and social content and its effect on interpretation.
+
+A. Tokens
+B. Pragmatic Analysis
+C. Symbolic Analysis
+D. Morphical And Lexical Analysis
+|||
+Answer: B. Pragmatic Analysis
+
+Explanation: Pragmatic analysis focuses on how real-world context, speaker intent, and overall communicative and social content shape the interpretation of utterances beyond their literal linguistic meaning.
+Exams: SU 2023 - TE2
+===
+[Evaluation Metrics] (Select 4)
+Which evaluation metrics are used in text classification?
+
+A. Accuracy
+B. BLEU Score
+C. Precision
+D. Recall
+E. F1-Score
+F. ROUGE
+|||
+Answer: A. Accuracy
+Answer: C. Precision
+Answer: D. Recall
+Answer: E. F1-Score
+
+Explanation: Accuracy, Precision, Recall, and F1-Score are standard metrics for evaluating text classification predictions against ground-truth class labels. BLEU and ROUGE are instead used to evaluate text generation tasks such as machine translation and summarization.
+Exams: SP 2026 - FE
+===
+[Evaluation Metrics] (Choose 1 answer)
+In NLP, what does ROUGE stand for?
+
+A. Recall-Oriented Understanding and Generation Evaluation
+B. Recall-Oriented Understudy for Gisting Evaluation
+C. Ranking Of Useful Generated Examples
+D. Reinforcement-Oriented Unsupervised Generation Estimator
+|||
+Answer: B. Recall-Oriented Understudy for Gisting Evaluation
+
+Explanation: ROUGE stands for Recall-Oriented Understudy for Gisting Evaluation. It is a suite of evaluation metrics commonly used for automatic summarization and machine translation that measures n-gram and subsequence overlap against reference texts.
+Exams: SP 2026 - FE
+===
+[Evaluation Metrics] (Choose 1 answer)
+Which of the following measurements are used to evaluate the quality of entity recognition?
+
+A. Precision
+B. Recall
+C. F-measure
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: Named entity recognition systems are standardly evaluated using precision, recall, and F-measure (the harmonic mean of precision and recall).
+Exams: SU 2024 - TE1
+===
+[HMM & POS Tagging] (Choose 1 answer)
+In POS tagging problem, what is the output of Viterbi algorithm?
+
+A. Probability of word sequence given a particular tag sequence
+B. Optimal transition and observation probabilities for HMM
+C. Probability of the best tag sequence given a word sequence
+D. None of the others
+|||
+Answer: D. None of the others
+
+Explanation: In POS tagging, the Viterbi algorithm decodes and outputs the most probable (best) tag sequence for a given word sequence via backtracking, rather than outputting a probability value. Additionally, its internal score maximizes the unnormalized joint probability P(W, T) rather than computing the conditional probability P(T | W) directly.
+Exams: SP 2026 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Which of the following statements best describes the purpose of smoothing in handling zero values in the transition matrix?
+
+A. Smoothing adjusts probabilities to prevent zero values, improving model generalization
+B. Smoothing increases the size of the transition matrix by adding more rows and columns
+C. Smoothing removes any negative probabilities from the transition matrix.
+D. Smoothing converts all transition probabilities to equal values
+|||
+Answer: A. Smoothing adjusts probabilities to prevent zero values, improving model generalization
+
+Explanation: Smoothing redistributes a small amount of probability mass to unseen transitions in an HMM transition matrix so zero entries do not collapse sequence probabilities, improving generalization on unseen data.
+Exams: SP 2026 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+HMM model formula is combination of
+
+A. N gram and Naive bayes
+B. Logistic regression
+C. SVM
+D. Euclidean distance between words
+|||
+Answer: A. N gram and Naive bayes
+
+Explanation: A Hidden Markov Model combines Markov/N-gram transition probabilities between consecutive hidden states with Naive Bayes-style generative emission probabilities linking each state to its observed word. Together, these estimate the most likely sequence of tags for a given word sequence.
+Exams: SP 2026 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+In HMMs, spaces are connected via _________ matrices {T,A} to represent the probability of ___________ from one state to another following their __________
+
+A. Transitions, Transitioning, Connections
+B. Attribute, Changing, groups
+C. Label, moving, sets
+D. Attribute, moving, sets
+|||
+Answer: A. Transitions, Transitioning, Connections
+
+Explanation: In a Hidden Markov Model (HMM), states are linked via transition matrices (denoted T or A) that specify the probability of transitioning from one state to another along their connections.
+Exams: FA 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Among Which Of Following Models Identify Dependency Between Each State And The Entire Input Sequences
+
+A. Conditional Random Fields
+B. Maximum Entropy Markov Model
+C. Naive Bayes Model
+D. Depth-First Model
+|||
+Answer: A. Conditional Random Fields
+
+Explanation: Conditional Random Fields (CRFs) are globally normalized discriminative sequence models that condition each state and state transition on features drawn from the entire input sequence. Unlike HMMs or locally normalized MEMMs, CRFs capture global sequence dependencies without suffering from the label bias problem.
+Exams: FA 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+"I bought a beautiful dress at the mall". The part of speech of underline word is _________
+
+A. Preposition
+B. Adjective
+C. Noun
+D. Adverb
+|||
+Answer: B. Adjective
+
+Explanation: In this standard parts-of-speech question, the intended underlined word (whose underline formatting was omitted in the exam UI) is "beautiful." Because "beautiful" describes the noun "dress," its part of speech is an adjective.
+Exams: FA 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+In Viterbi's algorithm, the selected paths are regarded as _________
+
+A. survivors
+B. defenders
+C. destroyers
+D. carriers
+|||
+Answer: A. survivors
+
+Explanation: At each step of Viterbi's dynamic programming algorithm, only the highest-probability path leading into each state is kept; these retained paths are called survivor paths (or survivors).
+Exams: FA 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+HMM are designed to model the joint distribution P(H , O) , where H is the _____ state and O is the _______ state
+
+A. Hidden, Observed
+B. Unobservable, Hidden
+C. Classified, Completed
+D. Open, Completed
+|||
+Answer: A. Hidden, Observed
+
+Explanation: A Hidden Markov Model (HMM) models the joint probability distribution P(H, O) over a sequence of hidden (unobserved) states H and observed output states O.
+Exams: FA 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+For HMM Model, with N hidden states, V observable states, what is the dimension of State Transition Probability Matrix
+
+A. N×V
+B. N×1
+C. N×N
+D. 1 For HMM Model, with N hidden states, V observable states, what is the dimension of Emission Probability ×N
+|||
+Answer: C. N×N
+
+Explanation: The state transition probability matrix A stores the probability of transitioning from each of the N hidden states to each of the N hidden states, giving it dimensions N×N. (By contrast, the emission probability matrix has dimensions N×V.)
+Exams: SU 2024 - TE1
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Given a sequence of observations and a HMM model, which of the following fundamental problems of HMM finds the most likely sequence of states that produced the observations in an efficient way?
+
+A. Evaluation problem
+B. Likelihood estimation problem
+C. Decoding problem
+D. Learning problem
+|||
+Answer: C. Decoding problem
+
+Explanation: In Hidden Markov Models, the decoding problem seeks the most probable sequence of hidden states given an observation sequence and model parameters, which is solved efficiently using the Viterbi algorithm.
+Exams: SP 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Where the additional variables does are added in HMM?
+
+A. Temporal model
+B. Reality model
+C. Probability model
+D. In all three models, temporal, reality and probability model
+|||
+Answer: A. Temporal model
+
+Explanation: An HMM is a temporal probabilistic model over sequential time slices, so additional state variables (for instance, to satisfy the Markov property or extend the state representation) are added to the temporal model.
+Exams: SP 2024 - FE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Parts-of-Speech tagging Does not determine ____________
+
+A. part-of-speech for each word dynamically as per meaning of the sentence
+B. part-of-speech for each word dynamically as per sentence structure
+C. all part-of-speech for a specific word given as input
+D. all part-of-speech for a specific stem from input
+|||
+Answer: D. all part-of-speech for a specific stem from input
+
+Explanation: POS tagging operates on surface words in context—dynamically assigning parts of speech based on sentence meaning and structure or identifying possible POS tags for a given word. It does not determine all parts of speech for a stem, because stemming strips morphological suffixes that carry grammatical category cues.
+Exams: SP 2024 - RE
+===
+[HMM & POS Tagging] (Choose 1 answer)
+Which of the following NLP tasks use sequential labeling technique?
+
+A. POS tagging
+B. Named Entity Recognition
+C. Speech recognition
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: POS tagging, Named Entity Recognition (NER), and speech recognition can all be formulated as sequence labeling tasks that assign labels to sequential inputs (such as words or acoustic frames) using models like HMMs, CRFs, or recurrent/neural sequence models.
+Exams: SU 2023 - TE2
+===
+[Information Extraction & NER] (Select all that apply)
+Named Entity Recognition (NER) involves extracting and classifying named entities into some pre-defined classes such as Person, Organization, Location. This task can be approached in different ways depending on whether you predict a label for each token or generate the labeled sentence.
+Which of the following RNN types can be used to address NER task? (select all that apply)
+
+A. One-to-one RNN
+B. Many-to-one RNN
+C. Symmetric many-to-many RNN
+D. Asymmetric many-to-many RNN
+|||
+Answer: C. Symmetric many-to-many RNN
+Answer: D. Asymmetric many-to-many RNN
+
+Explanation: A symmetric many-to-many RNN produces one entity label per input token (matching input and output lengths), whereas an asymmetric many-to-many (encoder-decoder) RNN can generate a labeled output sentence whose length differs from the input. One-to-one and many-to-one RNNs do not output sequences of entity tags.
+Exams: SP 2026 - FE
+===
+[Information Extraction & NER] (Choose 1 answer)
+Named entities can be recognized and classified by:
+
+A. Viterbi Algorithm
+B. Featured-based or neural sequence labelling techniques.
+C. Hidden Markov Model
+D. Maximum Likelihood Estimation
+|||
+Answer: B. Featured-based or neural sequence labelling techniques.
+
+Explanation: Named Entity Recognition (NER) is standardly framed as a sequence labeling task (e.g., BIO tagging) solved using feature-based models like CRFs/MEMMs or neural sequence labeling models such as BiLSTM-CRF and Transformers. Viterbi and MLE are supporting decoding and parameter-estimation algorithms rather than complete NER frameworks.
+Exams: FA 2024 - FE
+===
+[Information Extraction & NER] (Choose 1 answer)
+In NLP, The process of identifying people, an organization from a given sentence, paragraph is called
+
+A. Stemming
+B. Lemmatization
+C. Stop word removal
+D. Named entity recognition
+|||
+Answer: D. Named entity recognition
+
+Explanation: Named entity recognition (NER) is the NLP task of locating and classifying proper names—such as people, organizations, and locations—within unstructured text.
+Exams: SU 2024 - TE1
+===
+[Information Extraction & NER] (Choose 1 answer)
+Given a stream of text, Named Entity Recognition determines which pronoun maps to which noun.
+
+A. TRUE
+B. FALSE
+|||
+Answer: B. FALSE
+
+Explanation: Determining which pronoun refers to which noun is coreference (or anaphora) resolution, not Named Entity Recognition. NER instead identifies and classifies named entities such as people, organizations, and locations in text.
+Exams: SP 2024 - FE
+===
+[Information Extraction & NER] (Choose 1 answer)
+Which application use to determine people in context?
+
+A. Stemming
+B. Lemmatization
+C. Stop word removal
+D. Named entity recognition
+|||
+Answer: D. Named entity recognition
+
+Explanation: Named Entity Recognition (NER) identifies and classifies entities such as people, organizations, and locations from text based on context. Stemming, lemmatization, and stop word removal are text preprocessing techniques rather than entity identification tasks.
+Exams: SP 2024 - RE
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+Given a corpus of N documents, a randomly selected document contains T terms, with "data" appearing K times. If "data" is present in N/3 documents, what is the TF-IDF value for "data" in the selected document?
+
+A. K * Log(3) / T
+B. KT * Log(3)
+C. T * Log(3) / K
+D. Log(3) / KT
+|||
+Answer: A. K * Log(3) / T
+
+Explanation: Term frequency is TF = K / T, and inverse document frequency is IDF = Log(N / (N/3)) = Log(3). Multiplying them gives TF-IDF = (K / T) * Log(3) = K * Log(3) / T.
+Exams: SP 2026 - FE
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+A corpus consists of N documents. One randomly chosen document has T total terms, and the term "hello" occurs K times within it. If "hello" appears in roughly one-third of all documents in the corpus, what is the product of TF (term frequency) and IDF (inverse document frequency)?
+
+A. KT * Log(3)
+B. T * Log(3) / K
+C. K * Log(3) / T
+D. Log(3) / KT
+|||
+Answer: C. K * Log(3) / T
+
+Explanation: Term frequency is TF = K / T, and inverse document frequency is IDF = Log(N / (N / 3)) = Log(3). Multiplying the two yields TF × IDF = K * Log(3) / T.
+Exams: SP 2024 - FE
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+_______________ extracts all the documents containing the key words
+
+A. Information Extraction
+B. Information Retrieval
+C. Inflection
+D. Inflation
+|||
+Answer: B. Information Retrieval
+
+Explanation: Information Retrieval (IR) focuses on finding and returning relevant documents from a collection that match a user's query keywords, whereas Information Extraction pulls structured facts from within text.
+Exams: SP 2024 - FE
+===
+[Information Retrieval & TF-IDF] (Choose 1 answer)
+IR (Information Retrieval) and IE (Information Extraction) are the two same thing.
+
+A. TRUE
+B. FALSE
+|||
+Answer: B. FALSE
+
+Explanation: Information Retrieval (IR) finds and returns relevant documents matching a query, whereas Information Extraction (IE) pulls structured information (entities, relations, events) out of unstructured text.
+Exams: SP 2024 - RE
+===
+[Language Models & N-grams] (Choose 1 answer)
+Which of the following is an example of N-gram smoothing technique used in language models?
+
+A. Gradient descent smoothing
+B. Add-one smoothing
+C. Kernel smoothing
+D. Fourier smoothing
+|||
+Answer: B. Add-one smoothing
+
+Explanation: Add-one (Laplace) smoothing is a classic N-gram smoothing technique that adds 1 to every N-gram count so unseen word sequences receive a non-zero probability.
+Exams: SP 2026 - FE
+===
+[Language Models & N-grams] (Choose 1 answer)
+In add-k smoothing method, for a small k value, what would be perplexity?
+
+A. High perplexity
+B. Zero perplexity
+C. Low perplexity
+D. Perplexity is not disturbed
+|||
+Answer: A. High perplexity
+
+Explanation: In add-k smoothing, a very small k allocates near-zero probability mass to unseen n-grams in the test set. Because perplexity is inversely related to test-set probability, those tiny probabilities cause severe log-likelihood penalties and result in high perplexity.
+Exams: SU 2024 - TE1
+===
+[Language Models & N-grams] (Choose 1 answer)
+When training a language model, if we use an overly narrow corpus, the probabilities
+
+A. Don't reflect the task
+B. Reflect all possible wordings
+C. Reflect intuition
+D. Don't generalize
+|||
+Answer: D. Don't generalize
+
+Explanation: Training a language model on an overly narrow corpus causes it to overfit to that specific domain, so its estimated probabilities fail to generalize to broader or unseen text.
+Exams: SU 2024 - TE1
+===
+[Language Models & N-grams] (Choose 1 answer)
+How many unigram phrases can be generated from the sentence "Delhi is the capital of but Mumbai is the financial capital of India." after performing stop-word removal and replacing punctuation marks with a single space?
+
+A. 8
+B. 7
+C. 6
+D. 5
+|||
+Answer: D. 5
+
+Explanation: Removing common English stop words ("is", "the", "of", "but") and punctuation leaves the tokens "Delhi", "capital", "Mumbai", "financial", "capital", and "India". Counting distinct unigram phrases yields 5 unique terms: Delhi, capital, Mumbai, financial, and India.
+Exams: SP 2024 - FE
+===
+[Language Models & N-grams] (Choose 1 answer)
+What is the number of trigrams in a normalized sentence of length n words?
+
+A. n
+B. n-1
+C. n-2
+D. n-3
+|||
+Answer: C. n-2
+
+Explanation: For a sequence of n words, the number of contiguous k-grams is n - k + 1. Setting k = 3 for trigrams yields n - 3 + 1 = n - 2 trigrams.
+Exams: SP 2024 - RE
+===
+[Language Models & N-grams] (Choose 1 answer)
+How many trigrams phrases can be generated from the following sentence, after performing stop word removal? Google is one of the most widely used search engine in Vietnam.
+
+A. 2
+B. 3
+C. 4
+D. 5
+|||
+Answer: C. 4
+
+Explanation: Removing the stop words ('is', 'one', 'of', 'the', 'most', 'in') leaves 6 content words ('Google', 'widely', 'used', 'search', 'engine', 'Vietnam'), which yield 6 - 3 + 1 = 4 trigrams.
+Exams: SP 2024 - RE
+===
+[Language Models & N-grams] (Choose 1 answer)
+Which of the following is not a problem when using Maximum Likelihood Estimation to obtain parameters in a language model?
+
+A. Unreliable estimates where there is little training data
+B. Out-of-vocabulary terms
+C. Overfitting
+D. Smoothing
+|||
+Answer: D. Smoothing
+
+Explanation: Smoothing is a technique used to fix MLE problems (such as zero probabilities from sparse data and unseen n-grams), not a problem of MLE itself.
+Exams: SP 2024 - RE
+===
+[Language Models & N-grams] (Choose 1 answer)
+What will be the perplexity value if you calculate the perplexity of an unsmoothed language model on a test corpus with unseen words?
+
+A. Zero
+B. Infinity
+C. Any Non-Zero Value
+D. Inefficient
+|||
+Answer: B. Infinity
+
+Explanation: Perplexity is defined as the inverse probability of the test set normalized by the number of words, PP(W) = P(w_1...w_N)^(-1/N). In an unsmoothed language model, any unseen word has probability 0, making the sequence probability 0 and the resulting perplexity infinity.
+Exams: SU 2023 - TE2
+===
+[Machine Translation & Seq2Seq] (Choose 1 answer)
+What is the typical beam width value commonly used in beam search to ensure optimal sequence selection in neural machine translation models?
+
+A. 5
+B. 6
+C. 7
+D. 8
+|||
+Answer: A. 5
+
+Explanation: In neural machine translation, a beam width of 5 is widely used as the standard default because it balances translation quality and computational cost. Larger beam widths increase decoding overhead with diminishing returns and can degrade BLEU scores due to length bias.
+Exams: SP 2026 - FE
+===
+[Machine Translation & Seq2Seq] (Choose 1 answer)
+Machine Translation is that converts
+
+A. Human language to machine language
+B. One human language to another
+C. Any human language to English
+D. Machine language to human language
+|||
+Answer: B. One human language to another
+
+Explanation: Machine translation is the NLP task of automatically translating text or speech from one natural (human) language into another human language.
+Exams: FA 2024 - FE
+===
+[Machine Translation & Seq2Seq] (Choose 1 answer)
+Which data is used to use supervised approach for Machine translation
+
+A. Plain text
+B. Labelled text
+C. Dictionary
+D. Vectors
+|||
+Answer: B. Labelled text
+
+Explanation: Supervised machine translation requires labelled text—specifically parallel corpora where source-language sentences are paired with their target-language reference translations. Plain (unlabelled) monolingual text is used in unsupervised or self-supervised approaches rather than supervised training.
+Exams: SP 2024 - FE
+===
+[Machine Translation & Seq2Seq] (Choose 1 answer)
+What Creates Problems In Machine Translation?
+
+A. Different Level Of Ambiguities
+B. Processing Power
+C. Memory
+D. Diversity
+|||
+Answer: A. Different Level Of Ambiguities
+
+Explanation: Lexical, syntactic, semantic, and pragmatic ambiguities across source and target languages are the primary linguistic challenge in machine translation.
+Exams: SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+What is Morphical and Lexical Analysis?
+
+A. It depicts analyzing, identifying and description of the structure of words. It includes dividing a text into paragraphs, words and the sentences.
+B. This component transfers linear sequences of words into structures.
+C. This only abstracts the dictionary meaning or the real meaning from the given context.
+D. All of the others
+|||
+Answer: A. It depicts analyzing, identifying and description of the structure of words. It includes dividing a text into paragraphs, words and the sentences.
+
+Explanation: Morphological and lexical analysis examines the internal structure of words (morphemes) and segments raw text into paragraphs, sentences, and word tokens. Options B and C instead describe syntactic analysis and semantic analysis, respectively.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+The lexical representation of a word-form is also called as _________.
+
+A. Morphophonemic
+B. Morphotacties
+C. Morphology
+D. None of the others
+|||
+Answer: A. Morphophonemic
+
+Explanation: In two-level morphology, the underlying lexical representation of a word-form (prior to applying surface spelling or phonological rules) is also called the morphophonemic representation. Morphotactics refers to valid morpheme ordering rules, and morphology is the broader study of word structure.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 2 answers)
+Which one of the following are keyword Normalization techniques in NLP. (select 2)
+
+A. Stemming
+B. Part of Speech
+C. Named entity recognition
+D. Lemmatization
+|||
+Answer: A. Stemming
+Answer: D. Lemmatization
+
+Explanation: Stemming and lemmatization are text normalization techniques that reduce inflected or derived word forms to a common root or canonical base form (lemma). Part of Speech tagging and Named Entity Recognition are linguistic annotation and extraction tasks rather than normalization.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+____________ is a model of behavior composed of state, transition and actions.
+
+A. FST
+B. FSA
+C. DAWG
+D. Stemmer Algorithm
+|||
+Answer: B. FSA
+
+Explanation: A Finite-State Automaton (FSA, or finite-state machine) is defined as a model of behavior composed of states, transitions, and actions. By contrast, an FST extends an FSA to map input strings to output strings, and a DAWG is a compact acyclic graph structure for storing a lexicon.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+A ____________ defines all the word forms of a given stem and also provides a feature structure with every word form. The ____________ is efficient for inflectional rich languages.
+
+A. Paradigm, paradigm-based approach
+B. Paradigm based approach, paradigm
+C. Paradigm, rule-based Approach
+D. None of the others
+|||
+Answer: A. Paradigm, paradigm-based approach
+
+Explanation: A paradigm defines all inflected word forms for a given stem along with each form's grammatical feature structure. Grouping stems by shared inflectional paradigms makes the paradigm-based approach particularly efficient for inflectionally rich languages.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+An FST is a classical finite-state automaton whose transitions are _________, instead of single symbols.
+
+A. Labeled with tokens
+B. Labeled with pairs
+C. Not labeled
+D. Both a & b
+|||
+Answer: B. Labeled with pairs
+
+Explanation: A finite-state transducer (FST) maps between an input tape and an output tape, so its transitions are labeled with symbol pairs rather than single symbols.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+____________ morphology uses many more affixes than ____________ morphology.
+
+A. Inflectional, derivational
+B. Derivational, inflectional
+C. Direct, Indirect
+D. None of the others
+|||
+Answer: B. Derivational, inflectional
+
+Explanation: Derivational morphology employs a large inventory of prefixes and suffixes to create new words or alter word classes, whereas inflectional morphology uses only a small, fixed set of grammatical affixes.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+What is a stemmer?
+
+A. A system of rules mapping two representations to one another, with each rule modeled by a finite-state transducer.
+B. A method that takes a raw text corpus as input and outputs a segmentation of the word forms observed in it.
+C. A tool for stripping affixes using a rule set made up of a list of stems and replacement rules.
+D. All of the others
+|||
+Answer: C. A tool for stripping affixes using a rule set made up of a list of stems and replacement rules.
+
+Explanation: A stemmer removes affixes to reduce inflected words to a base stem using replacement rules, whereas option A describes two-level FST rules and option B describes unsupervised morphological segmentation.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+How is the word "changing" lematized?
+
+A. chang
+B. changin
+C. chan
+D. change
+|||
+Answer: D. change
+
+Explanation: Lemmatization reduces an inflected word to its valid dictionary base form (lemma) using morphological analysis, converting "changing" to "change". Truncated non-word stems like "chang" are produced by stemming rather than lemmatization.
+Exams: FA 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+e.g. 'do', 'eat', 'go' are examples of which type of verb
+
+A. Regular verb
+B. Irregular verb
+C. Complex verb
+D. Normal verb
+|||
+Answer: B. Irregular verb
+
+Explanation: Irregular verbs such as 'do' (did/done), 'eat' (ate/eaten), and 'go' (went/gone) do not follow the standard regular '-ed' suffixation pattern for past tense and past participle forms.
+Exams: SU 2024 - TE1
+===
+[Morphology] (Choose 1 answer)
+______ morphology is a type of word formation that creates new lexemes
+
+A. Derivational morphology
+B. Compound morphology
+C. Inflectional morphology
+D. Complex morphology
+|||
+Answer: A. Derivational morphology
+
+Explanation: Derivational morphology forms new lexemes (often altering lexical meaning or part of speech, such as 'teach' to 'teacher'), whereas inflectional morphology only modifies a word to express grammatical features like tense or number within the same lexeme.
+Exams: SU 2024 - TE1
+===
+[Morphology] (Choose 1 answer (Note: 2 valid answers))
+Which one of the following is morpheme of the word "unbelievable"?
+
+A. un
+B. unbe
+C. evable
+D. able
+|||
+Answer: A. un
+Answer: D. able
+
+Explanation: The word "unbelievable" decomposes into three morphemes: the bound prefix "un-", the root "believe", and the bound suffix "-able". Both "un" (A) and "able" (D) are valid morphemes of the word—unlike "unbe" and "evable"—even though the exam question asks to choose only one answer.
+Exams: SU 2024 - TE1
+===
+[Morphology] (Choose 1 answer)
+Which of the following techniques can be used for keyword normalization in NLP, the process of converting a keyword into its base form?
+
+A. Lemmatization
+B. Soundex
+C. Cosine Similarity
+D. N-grams
+|||
+Answer: A. Lemmatization
+
+Explanation: Lemmatization normalizes words by reducing inflected forms to their dictionary base form (lemma) using morphological and vocabulary analysis. Soundex is for phonetic matching, Cosine Similarity measures vector similarity, and N-grams represent contiguous token sequences.
+Exams: SU 2024 - TE1
+===
+[Morphology] (Choose 1 answer)
+_________ are created by removing the suffixes or prefixes used with a word. This process is called as _________
+
+A. Stems, Stemming
+B. Lemma, Lemmatization
+C. Corpus
+D. Suffix stripping
+|||
+Answer: A. Stems, Stemming
+
+Explanation: Stemming produces stems by stripping prefixes or suffixes from words, whereas lemmatization uses morphological analysis and a dictionary to map words to their canonical base form (lemma).
+Exams: SU 2024 - TE1
+===
+[Morphology] (Choose 1 answer)
+The most widely used stemmer algorithm is ____________
+
+A. Viterbi Algorithm
+B. Porter Algorithm
+C. Decision Algorithm
+D. Stemmer Algorithm
+|||
+Answer: B. Porter Algorithm
+
+Explanation: The Porter Stemmer (Porter Algorithm) is the most widely used suffix-stripping stemming algorithm in English NLP. Viterbi is used for sequence decoding (e.g., HMM POS tagging), not stemming.
+Exams: SP 2024 - FE
+===
+[Morphology] (Choose 1 answer)
+______ used for stripping of affixes. It uses a set of rules containing a list of stems and replacement rules.
+
+A. Two-level morphology model
+B. Chomsky Model
+C. Finite State Automata
+D. Stemmer
+|||
+Answer: D. Stemmer
+
+Explanation: A stemmer reduces inflected or derived words to their stem by stripping affixes using a set of stems and heuristic replacement rules (such as the Porter stemmer).
+Exams: SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+Morphotactics is a model of
+
+A. Spelling modifications that may occur during affixation
+B. How and which morphemes can be affixed to a stem
+C. All affixes in the English language
+D. N-grams of affixes and stems
+|||
+Answer: B. How and which morphemes can be affixed to a stem
+
+Explanation: Morphotactics models morpheme ordering, specifying which morphemes can attach to a stem and in what valid sequence. Spelling changes that happen during affixation are handled instead by orthographic rules.
+Exams: SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+What are the components of Morphological Analyzer acc., to Shrivastava et. al 2005?
+
+A. The recognition engine, identifying suffixes, and finding a stem within the input word algorithms
+B. Morpheme lexeme, Set of rules governing the spelling and composition of morphologically complex words & Decision algorithm
+C. The recognition engine, set of rules & Algorithm
+D. All of the others
+|||
+Answer: A. The recognition engine, identifying suffixes, and finding a stem within the input word algorithms
+
+Explanation: In Shrivastava et al. (2005), the morphological analyzer is organized around a recognition engine coupled with algorithms for identifying suffixes and finding the stem within an input word. These components work together to strip inflections and extract root forms and grammatical features.
+Exams: SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+__________ is an advanced version of FSA (finite state automata) and is used to represent the lexicon computationally.
+
+A. FST
+B. FSA
+C. DAWG
+D. Stemmer Algorithm
+|||
+Answer: A. FST
+
+Explanation: A Finite State Transducer (FST) extends a Finite State Automaton (FSA) by mapping between input and output symbol tapes, making it ideal for computationally representing lexicons and morphological rules.
+Exams: SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+This type of automata maps between two sets of symbols.
+
+A. DFA
+B. Turing Machine
+C. FST
+D. NFA
+|||
+Answer: C. FST
+
+Explanation: A Finite State Transducer (FST) is a finite-state automaton with two tapes that maps strings from one set of symbols (input) to another set of symbols (output).
+Exams: SP 2024 - RE
+===
+[Morphology] (Choose 1 answer)
+Function morphemes are also called _____________
+
+A. open-class morphemes
+B. sub-class morphemes
+C. super-class morphemes
+D. closed-class morphemes
+|||
+Answer: D. closed-class morphemes
+
+Explanation: Function morphemes (such as prepositions, conjunctions, articles, and pronouns) belong to a fixed grammatical set that rarely admits new members, so they are also known as closed-class morphemes. In contrast, content/lexical morphemes belong to open classes.
+Exams: SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+Which of the following techniques can be used for the purpose of keyword normalization, the process of converting a keyword into its meaningful base form?
+
+A. Lemmatization
+B. Levenshtein distance
+C. Morphing
+D. Stemming
+|||
+Answer: A. Lemmatization
+
+Explanation: Lemmatization uses vocabulary and morphological analysis to reduce words to their valid, meaningful dictionary base form (lemma). Unlike stemming, which crudely strips affixes and often yields non-word roots, lemmatization preserves linguistic meaning.
+Exams: SU 2023 - TE2
+===
+[Morphology] (Choose 1 answer)
+Which is a finite state machine with two tapes: an input tape and an output tape
+
+A. Finite State Transducers (FSTs)
+B. Finite State Translators (FSTs)
+C. Finite Automata
+D. Deterministic Finite Automaton
+|||
+Answer: A. Finite State Transducers (FSTs)
+
+Explanation: A Finite State Transducer (FST) is a finite-state machine with two tapes—an input tape and an output tape—allowing it to translate or map strings between representations, unlike standard finite automata which only accept or reject input on a single tape.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+A set of methods that transform raw data into numerical features used for machine learning
+
+A. What is 1-hot encoding?
+B. What is a Bag of Word?
+C. What is feature extraction?
+D. What is feature detection in images?
+|||
+Answer: C. What is feature extraction?
+
+Explanation: Feature extraction refers broadly to the set of methods that transform raw data (such as text) into numerical feature representations suitable for machine learning algorithms. One-hot encoding and Bag of Words are specific feature extraction techniques, while feature detection applies to computer vision.
+Exams: SP 2026 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Image summarization finds the most representative images within an _______ collection
+
+A. Text
+B. Image
+C. Sound
+D. Word
+|||
+Answer: B. Image
+
+Explanation: Image summarization (image collection summarization) selects a concise subset of the most representative images from a larger image collection to capture its overall visual content.
+Exams: SP 2026 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+____________ Is the Third Stage in NLP?
+
+A. Syntactic Analysis
+B. Discourse Analysis
+C. Semantic Analysis
+D. Pragmatic Analysis
+|||
+Answer: C. Semantic Analysis
+
+Explanation: The five classic stages of NLP are (1) Lexical/Morphological Analysis, (2) Syntactic Analysis, (3) Semantic Analysis, (4) Discourse Analysis/Integration, and (5) Pragmatic Analysis. Therefore, Semantic Analysis is the third stage.
+Exams: SP 2026 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+P( a queen or a king or a heart) from a deck of cards
+
+A. 4/13
+B. 19/52
+C. 1/36
+D. 5/12
+|||
+Answer: B. 19/52
+
+Explanation: A standard 52-card deck contains 4 queens, 4 kings, and 13 hearts, with 2 overlapping cards (the Queen of Hearts and the King of Hearts). By inclusion-exclusion, there are 4 + 4 + 13 - 2 = 19 favorable cards, giving a probability of 19/52.
+Exams: SP 2026 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+In which of the following areas can Natural Language Processing (NLP) be applied?
+
+A. All of the mentioned
+B. Automatic Text Summarization
+C. Automatic Question-Answering Systems
+D. Information Retrieval
+|||
+Answer: A. All of the mentioned
+
+Explanation: Natural Language Processing powers all three listed applications: automatic text summarization, question-answering systems, and information retrieval.
+Exams: SP 2026 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+In this technique, content is extracted from the original data, but the extracted content is not modified in any way
+
+A. Extraction-based summarization
+B. Abstraction-based summarization
+C. Aided summarization
+D. Keyphrase extraction
+|||
+Answer: A. Extraction-based summarization
+
+Explanation: Extraction-based (extractive) summarization builds a summary by selecting and copying important sentences or phrases directly from the original text without altering them. In contrast, abstraction-based summarization generates new paraphrased text to convey the main ideas.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following is a kind of text summarization?
+
+A. Topic-based summarization
+B. Extraction-based summarization
+C. History-based summarization
+D. Summarizing a text or article
+|||
+Answer: B. Extraction-based summarization
+
+Explanation: Text summarization is primarily divided into two main types: extraction-based (extractive) summarization and abstraction-based (abstractive) summarization. Extraction-based summarization builds a summary by selecting key sentences or phrases directly from the original text without generating new wording.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+What Symbolic Approach performs?
+
+A. This component transfers linear sequences of words into structures. It shows how the words are associated with each other. And focuses only on the literal meaning of words, phrases, and sentences
+B. It harnesses various mathematical techniques and often uses large text corpora to develop approximately generalized models of linguistic phenomena based on actual examples.
+C. It performs extensive analysis of linguistic phenomena through explicit representation of facts about language and well-understood knowledge representation schemas and associated algorithms.
+D. It is based on the interconnection of networks having simple processing units with knowledge stored in weights to identify connections between units.
+|||
+Answer: C. It performs extensive analysis of linguistic phenomena through explicit representation of facts about language and well-understood knowledge representation schemas and associated algorithms.
+
+Explanation: The symbolic approach to NLP relies on explicit representations of linguistic rules, facts, and structured knowledge schemas paired with formal algorithms. By contrast, option B describes the statistical approach and option D describes the connectionist (neural network) approach.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+This approach applies statistical methods to address limitations of the symbolic approach, leveraging mathematical techniques and large text corpora to build generalized models of linguistic phenomena from real examples.
+
+A. Convolutional Neural Networks.
+B. Rule based Approach.
+C. Corpus based.
+D. Statistical Approach
+|||
+Answer: D. Statistical Approach
+
+Explanation: The statistical approach to NLP addresses the limitations of hand-crafted symbolic systems by using mathematical and probabilistic techniques over large corpora to generalize from real language data.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following is the field of Natural Language Processing (NLP)?
+
+A. Computer Science
+B. Artificial Intelligence
+C. Computational linguistics
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: Natural Language Processing is an interdisciplinary field at the intersection of Computer Science, Artificial Intelligence, and Computational Linguistics. Therefore, all three listed fields are associated with NLP.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Zipf's law tells us:
+
+A. head words take major portion in English vocabulary;
+B. in a given corpus, if the most frequent word's frequency is 1, then the second frequent word's frequency is around 0.5;
+C. comparing to tail words, removing head words helps more to reduce the storage of documents represented by a vector space model when using a dense matrix data structure;
+D. smoothing is not necessary.
+|||
+Answer: B. in a given corpus, if the most frequent word's frequency is 1, then the second frequent word's frequency is around 0.5;
+
+Explanation: Zipf's law states that a word's frequency is inversely proportional to its frequency rank (f ∝ 1/r), so the second most frequent word occurs roughly half as often (0.5) as the most frequent word. By contrast, rare tail words make up the majority of vocabulary types and motivate smoothing.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Given a transactional dataset containing bakery products purchased by 1,000 customers, which of the following methods is most appropriate to find 'how many times a chocolate cup cake is bought when brownie and strawberry muffin are bought together.
+
+A. Neural Network
+B. Decision Tree
+C. K-means Clustering
+D. Association Rule Mining/Market Basket Analysis
+|||
+Answer: D. Association Rule Mining/Market Basket Analysis
+
+Explanation: Association Rule Mining (Market Basket Analysis) is designed to discover frequent itemsets and co-occurrence patterns in transactional data, such as items frequently purchased together. Neural networks, decision trees, and k-means clustering are used for supervised prediction or partitioning rather than mining purchase associations.
+Exams: FA 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Video summarization extracts the most important frames from the ______ content
+
+A. Video
+B. Image
+C. Sound
+D. Doccument
+|||
+Answer: A. Video
+
+Explanation: Video summarization automatically selects the most salient keyframes or segments from video content to produce a concise visual overview.
+Exams: SU 2024 - TE1
+===
+[NLP Fundamentals] (Choose 1 answer)
+One of the main challenge/s of NLP is _____________.
+
+A. Handling Tokenization
+B. Handling Ambiguity of Sentences
+C. Handling POS-Tagging
+D. All of the others
+|||
+Answer: B. Handling Ambiguity of Sentences
+
+Explanation: Natural language contains pervasive lexical, syntactic, semantic, and pragmatic ambiguity, making handling ambiguity of sentences one of the central challenges of NLP. Tokenization and POS-tagging are well-established foundational tasks rather than the primary overarching challenge.
+Exams: SU 2024 - TE1
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the below are NLP use cases?
+
+A. Detecting objects from an image
+B. Facial Recognition
+C. Speech Biometric
+D. Text Summarization
+|||
+Answer: D. Text Summarization
+
+Explanation: Text summarization is a core NLP task that condenses written documents while preserving key information. Object detection and facial recognition are computer vision tasks, and speech biometrics is a speaker authentication task rather than a standard NLP use case.
+Exams: SU 2024 - TE1
+===
+[NLP Fundamentals] (Choose 1 answer)
+What are the input and output of an NLP system?
+
+A. Speech and noise
+B. Speech and Written Text
+C. Noise and Written Text
+D. Noise and value
+|||
+Answer: B. Speech and Written Text
+
+Explanation: Natural Language Processing systems process human language, so their inputs and outputs take the form of speech and written text (such as in speech recognition, text-to-speech, and machine translation).
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+OCR (Optical Character Recognition) uses NLP.
+
+A. TRUE
+B. FALSE
+|||
+Answer: A. TRUE
+
+Explanation: Modern OCR systems rely on NLP techniques such as language models, lexicons, and contextual analysis to disambiguate visually similar characters and correct recognition errors.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following is used to mapping sentence plan into sentence structure?
+
+A. Text planning
+B. Sentence planning
+C. Text Realization
+D. All of the others
+|||
+Answer: C. Text Realization
+
+Explanation: In Natural Language Generation (NLG), text realization is the final stage responsible for mapping a sentence plan into a well-formed surface sentence structure. Text planning retrieves the relevant content, while sentence planning chooses words, phrases, and tone.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following is not an error correction and detection code?
+
+A. Block code
+B. Convolutional codes
+C. Passive codes
+D. Turbo codes
+|||
+Answer: C. Passive codes
+
+Explanation: Block codes, convolutional codes, and turbo codes are all standard error detection and forward error correction schemes used in coding and information theory. 'Passive codes' is not a recognized error detection or correction code.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+There are 7 boys in the class and 3 play in the band. There are 8 girls in the class and 2 play in the band. What is the probability of selecting a boy band member?
+
+A. 1/5
+B. 2/5
+C. 3/5
+D. 4/5
+|||
+Answer: A. 1/5
+
+Explanation: There are 7 + 8 = 15 students in the class in total, and 3 of them are boys who play in the band. Thus, the probability of randomly selecting a boy band member from the class is 3/15 = 1/5.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which one of the following is not a pre-processing technique in NLP?
+
+A. Stemming and Lemmatization
+B. converting to lowercase
+C. removing punctuations
+D. removal of stop words
+E. Sentiment analysis
+|||
+Answer: E. Sentiment analysis
+
+Explanation: Stemming/lemmatization, lowercasing, removing punctuation, and removing stop words are standard text pre-processing steps to clean and normalize text. Sentiment analysis is a downstream NLP classification task rather than a pre-processing technique.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which two areas are the main subfields of Natural Language Processing?
+
+A. Context and Expectations
+B. Recognition and Synthesis
+C. Semantics of Pragmatics
+D. Generation and Understanding
+|||
+Answer: D. Generation and Understanding
+
+Explanation: Natural Language Processing is broadly divided into Natural Language Understanding (NLU), which focuses on machine comprehension of text, and Natural Language Generation (NLG), which focuses on producing human-like language.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+What is considered the primary challenge in Natural Language Processing (NLP)?
+
+A. Handling Ambiguity of Sentences
+B. Handling Tokenization
+C. Handling POS-Tagging
+D. All of the mentioned
+|||
+Answer: A. Handling Ambiguity of Sentences
+
+Explanation: Natural language is inherently ambiguous at the lexical, syntactic, semantic, and pragmatic levels, making sentence ambiguity the core challenge of NLP. Tokenization and POS-tagging are routine preprocessing or analysis steps rather than the main overarching challenge.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Connectionist Approach is based on _____________.
+
+A. The interconnection of networks having simple processing units with knowledge stored in weights to identify connections between units.
+B. It performs extensive analysis of linguistic phenomena through explicit representation of facts about language and well-understood knowledge representation schemas and associated algorithms.
+C. It harnesses various mathematical techniques and often uses large text corpora to develop approximately generalized models of linguistic phenomena based on actual examples.
+D. None of Above
+|||
+Answer: A. The interconnection of networks having simple processing units with knowledge stored in weights to identify connections between units.
+
+Explanation: The connectionist approach models cognition and language using neural networks composed of interconnected simple processing units whose learned knowledge is encoded in connection weights. Options B and C instead describe the symbolic and statistical approaches, respectively.
+Exams: SP 2024 - FE
+===
+[NLP Fundamentals] (Choose 1 answer)
+P(rolling an odd number or a # >4) on a die
+
+A. 5/6
+B. 2/3
+C. 1/6
+D. 1/3
+|||
+Answer: B. 2/3
+
+Explanation: On a 6-sided die, the odd numbers are {1, 3, 5} and the numbers greater than 4 are {5, 6}. Their union is {1, 3, 5, 6}, giving a probability of 4/6 = 2/3.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+The Area Of Ai That Investigates Methods Of Facilitating Communication Between People And Computers Is:
+
+A. Natural Language Processing
+B. Symbolic Processing
+C. Decision Support
+D. Robotics
+|||
+Answer: A. Natural Language Processing
+
+Explanation: Natural Language Processing (NLP) is the branch of artificial intelligence dedicated to enabling computers to understand, interpret, and generate human language to facilitate human-computer communication.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+What are the two subfields of Natural Language Processing?
+
+A. Context and Expectations
+B. Recognition and Synthesis
+C. Semantics of Pragmatics
+D. Generation and Understanding
+|||
+Answer: D. Generation and Understanding
+
+Explanation: Natural Language Processing is broadly divided into two core subfields: Natural Language Understanding (NLU), which interprets human language, and Natural Language Generation (NLG), which produces human-readable text.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+What is the main challenge/s of NLP?
+
+A. Handling Ambiguity of Sentences
+B. Handling Tokenization
+C. Handling POS-Tagging
+D. All of the mentioned
+|||
+Answer: A. Handling Ambiguity of Sentences
+
+Explanation: Handling ambiguity—lexical, syntactic, semantic, and pragmatic—is the primary fundamental challenge in NLP because words and sentences can carry multiple meanings depending on context. Tokenization and POS-tagging are routine foundational tasks rather than the overarching challenge.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+An example of unstructured data is _____.
+
+A. age information
+B. customer reviews
+C. movie rating score
+D. gender of customers
+|||
+Answer: B. customer reviews
+
+Explanation: Customer reviews consist of free-form natural language text without a fixed tabular schema, making them unstructured data. In contrast, age, movie rating scores, and gender are structured attributes with predefined numeric or categorical formats.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Who discovered "Turing Test"?
+
+A. Alan Turing
+B. Venessa Turing
+C. Leibniz
+D. Descartes
+|||
+Answer: A. Alan Turing
+
+Explanation: Alan Turing introduced the Turing Test (originally called the imitation game) in his 1950 paper 'Computing Machinery and Intelligence' as a test of a machine's ability to exhibit human-like conversational intelligence.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+NLP stands for Natural Language Processing.
+
+A. True
+B. False
+|||
+Answer: A. True
+
+Explanation: In computer science and artificial intelligence, NLP stands for Natural Language Processing, the subfield dedicated to enabling computers to analyze, understand, and generate human language.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+What is outcome thinking?
+
+A. Knowing what you want rather than what you don't want.
+B. Know about others
+C. Know about the society None
+D. language
+|||
+Answer: A. Knowing what you want rather than what you don't want.
+
+Explanation: This question originates from Neuro-Linguistic Programming (often confused with Natural Language Processing in exam banks), where outcome thinking means focusing on knowing what you want to achieve rather than dwelling on what you do not want.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+The process of converting data to something a computer can understand is referred to as ____________
+
+A. Post processing
+B. Pre processing
+C. Pre defined
+D. Post defined
+|||
+Answer: B. Pre processing
+
+Explanation: Preprocessing (pre-processing) is the initial pipeline stage that cleans, normalizes, and transforms raw text or data into a structured representation that a computer or NLP model can understand and process.
+Exams: SP 2024 - RE
+===
+[NLP Fundamentals] (Choose 1 answer)
+Which of the following is not true input for the NLP?
+
+A. Image
+B. Text
+C. Types input
+D. Speech
+|||
+Answer: A. Image
+
+Explanation: NLP processes linguistic data such as text, typed input, and spoken language (speech). Images are visual data processed by computer vision systems rather than direct inputs for NLP.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+Typing buckled when you meant bucked is a type of which Spelling error
+
+A. Non-word Errors
+B. Real Word Errors
+C. Cognitive Errors
+D. Short forms/Slang/Lingo
+|||
+Answer: B. Real Word Errors
+
+Explanation: A real-word spelling error occurs when a typo produces another valid dictionary word, such as typing "buckled" instead of "bucked." Because the resulting word exists in the lexicon, detecting and correcting it requires surrounding context rather than a simple dictionary check.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+What are the components of NLP?
+
+A. Morphological and Lexical Analysis
+B. Syntactic Analysis and Semantic Analysis
+C. Discourse Integration, Pragmatic Analysis
+D. All of the others
+|||
+Answer: D. All of the others
+
+Explanation: Natural Language Processing is classically organized into five core components/phases: morphological and lexical analysis, syntactic analysis, semantic analysis, discourse integration, and pragmatic analysis. Therefore, all of the listed options are components of NLP.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+A Bidirectional Feedback Loop Links Computer Modelling With:
+
+A. Artificial Science
+B. Heuristic Processing
+C. Human Intelligence
+D. Cognitive Science
+|||
+Answer: D. Cognitive Science
+
+Explanation: Computer modeling and cognitive science are connected by a bidirectional feedback loop: theories of human cognition guide computational models, while simulating those models generates predictions that refine cognitive science theories.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 3 answers)
+Which of the following is/are the input(s) to k-means algorithm? (select 3)
+
+A. Number of clusters
+B. Class labels
+C. Distance metric
+D. Number of centroids
+|||
+Answer: A. Number of clusters
+Answer: C. Distance metric
+Answer: D. Number of centroids
+
+Explanation: K-means is an unsupervised clustering algorithm so it does not take class labels as input; instead, it requires the number of clusters (and corresponding number of centroids k) along with a distance metric to assign data points to their nearest centroid.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+Generating natural, conversational language that explains complex concepts in a way that is easy to consume.
+
+A. Intuitive
+B. Relevant
+C. Timely
+D. Space
+|||
+Answer: A. Intuitive
+
+Explanation: In Natural Language Generation (NLG), being intuitive means presenting complex data or concepts in natural, conversational language that readers can easily understand. Relevant and timely instead refer to tailoring content to the audience's needs and delivering it when needed.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+The study of the sound patterns in natural language and the rules that govern them is:
+
+A. Phonetics
+B. Morphology
+C. Phonology
+D. Syntax
+|||
+Answer: C. Phonology
+
+Explanation: Phonology is the branch of linguistics that studies the systematic organization of sound patterns in natural language and the rules governing how sounds combine. By contrast, phonetics examines the physical production and acoustic properties of speech sounds, while morphology and syntax concern word and sentence structure.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+Corpus Based Approach is also called ___________
+
+A. Statistical Approach
+B. Rule Based Approach
+C. CNN
+D. K- nearest
+|||
+Answer: A. Statistical Approach
+
+Explanation: In NLP, the corpus-based approach learns language patterns and probabilities from large collections of text, which is why it is also known as the statistical approach (as opposed to hand-crafted rule-based approaches).
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+NLP is concerned with the interactions between computers and human (natural) languages.
+
+A. True
+B. False
+|||
+Answer: A. True
+
+Explanation: Natural Language Processing (NLP) is the field of computer science and AI focused on enabling computers to understand, interpret, generate, and interact with human (natural) languages.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+What are the possible features of a text corpus in NLP?
+
+A. Count of the word in a document
+B. Vector notation of the word
+C. Part of Speech Tag
+D. Basic Dependency Grammar
+E. All of the others
+|||
+Answer: E. All of the others
+
+Explanation: Features extracted from an NLP text corpus can span lexical counts, vector word representations, part-of-speech tags, and syntactic dependency structures, so all of the listed options are valid features.
+Exams: SU 2023 - TE2
+===
+[NLP Fundamentals] (Choose 1 answer)
+How does the Statistical Approach work?
+
+A. It uses statistical methods to resolve some of the difficulties in symbolic approach. It does this by harnessing various mathematical techniques and often using large text corpora to develop approximately generalized models of linguistic phenomena based on actual examples.
+B. It performs extensive analysis of linguistic phenomena through explicit representation of facts about language and well-understood knowledge representation schemas and associated algorithms.
+C. It harnesses various mathematical techniques and often using large text corpora to develop approximately generalized models of linguistic phenomena based on actual examples.
+D. All of the others
+|||
+Answer: A. It uses statistical methods to resolve some of the difficulties in symbolic approach. It does this by harnessing various mathematical techniques and often using large text corpora to develop approximately generalized models of linguistic phenomena based on actual examples.
+
+Explanation: The statistical approach addresses limitations of the rule-based symbolic approach by applying statistical and mathematical techniques to large text corpora to build approximate generalized models from actual examples. Option B instead describes the symbolic approach, while Option C omits the core statistical motivation.
+Exams: SU 2023 - TE2
+===
+[NLTK & Python] (Choose 1 answer)
+Which of the following is a common NLP library in Python?
+
+A. NumPy
+B. spaCy
+C. Pandas
+D. Seaborn
+|||
+Answer: B. spaCy
+
+Explanation: spaCy is a dedicated Python library for Natural Language Processing (tokenization, POS tagging, parsing, NER), whereas NumPy, Pandas, and Seaborn are general-purpose numerical, tabular data, and visualization libraries.
+Exams: SP 2026 - FE
+===
+[NLTK & Python] (Choose 1 answer)
+Which tool is commonly used for NLP in Python?
+
+A. TensorFlow
+B. NLTK
+C. OpenCV
+D. Matplotlib
+|||
+Answer: B. NLTK
+
+Explanation: NLTK (Natural Language Toolkit) is a dedicated Python library widely used for NLP tasks such as tokenization, stemming, tagging, and parsing. TensorFlow is a general deep learning framework, OpenCV is for computer vision, and Matplotlib is for data visualization.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+Neural Networks are also known as ______________
+
+A. Statistical
+B. Symbolical
+C. Connectionist Approach
+D. All of above
+|||
+Answer: C. Connectionist Approach
+
+Explanation: Neural networks are also known as the connectionist approach in AI and NLP, because they represent and learn knowledge through weighted connections among networks of simple processing units rather than explicit symbolic rules.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Select 4)
+Which of the following are sequence models used in NLP?
+
+A. RNN
+B. Transformer
+C. Decision Tree
+D. HMM
+E. Naive Bayes
+F. LSTM
+|||
+Answer: A. RNN
+Answer: B. Transformer
+Answer: D. HMM
+Answer: F. LSTM
+
+Explanation: RNN, LSTM, Transformer, and HMM are all sequence models designed to capture sequential dependencies in text and language data. Decision Trees and Naive Bayes are non-sequential classifiers that treat input features without modeling sequential order.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+If your training loss increases with number of epochs, which of the following could be a possible issue with the learning process?
+
+A. Regularization is too low and model is overfitting
+B. Regularization is too high and model is underfitting
+C. Step size is too large
+D. Step size is too small
+|||
+Answer: C. Step size is too large
+
+Explanation: When the step size (learning rate) is too large, gradient descent updates overshoot the minimum of the loss function, causing the training loss to oscillate and diverge (increase) over epochs. Overfitting lowers training loss while raising validation loss, and too small a step size still decreases training loss slowly.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+Which of the following is not a gate in a vanilla Long Short-term Memory (LSTM)?
+
+A. Input gate
+B. Forget gate
+C. Hidden gate
+D. Output gate
+|||
+Answer: C. Hidden gate
+
+Explanation: A vanilla LSTM cell consists of three gates—the input gate, forget gate, and output gate—which regulate information flow into, out of, and within the cell state. There is no "hidden gate" in a standard LSTM architecture (only a hidden state).
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+In the Siamese network, the main goal of triplet loss is to
+
+A. Classify images into discrete categories
+B. Ensure the anchor is closer to the positive than to the negative by a margin
+C. Reduce model overfitting through dropout
+D. Increase the dimensionality of embeddings
+|||
+Answer: B. Ensure the anchor is closer to the positive than to the negative by a margin
+
+Explanation: Triplet loss optimizes a Siamese network using (anchor, positive, negative) tuples so that the distance between the anchor and positive embeddings is smaller than the distance between the anchor and negative embeddings by at least a chosen margin. This structures the embedding space so similar items cluster together and dissimilar items are pushed apart.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+In training neural networks for classification, why is the log of the predicted probability of the true class used (cross-entropy loss) instead of using raw probabilities (e.g., 1 - ŷ)?
+
+A. Because it strongly penalizes wrong high-probability predictions, gives useful gradients for learning, and avoids tiny numbers when handling sequence prediction.
+B. Because the log makes the loss always equal to zero when the prediction is wrong.
+C. Because the log guarantees that the predicted probabilities always sum to one.
+D. Because the log makes the loss independent of the probability assigned to the true class.
+|||
+Answer: A. Because it strongly penalizes wrong high-probability predictions, gives useful gradients for learning, and avoids tiny numbers when handling sequence prediction.
+
+Explanation: Using the negative log-probability (cross-entropy loss) heavily penalizes confident incorrect predictions, yields clean and effective gradients when paired with softmax/sigmoid outputs, and converts products of sequence probabilities into sums to prevent numerical underflow.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+Which model architecture introduced attention mechanism?
+
+A. CNN
+B. Transformer
+C. RNN
+D. GRU
+|||
+Answer: B. Transformer
+
+Explanation: The Transformer architecture (Vaswani et al., 2017) introduced a model built entirely around self-attention mechanisms rather than recurrence or convolution. Unlike CNNs, RNNs, and GRUs, attention is the foundational mechanism defining the Transformer.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+-Single layer NN data must be linearly separable
+-Need multi-layer for other data structures
+
+A. Neural Networks
+B. Distance measure of similarity
+C. Eigenvalue Formula
+D. Linearly Separable
+|||
+Answer: A. Neural Networks
+
+Explanation: A single-layer neural network (perceptron) can only classify linearly separable data because it forms a single linear decision boundary. Multi-layer neural networks with hidden layers and non-linear activations are required to model non-linearly separable data structures such as XOR.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+BERT uses:
+
+A. Unidirectional context
+B. Bidirectional context
+C. Random sampling
+D. Frequency analysis
+|||
+Answer: B. Bidirectional context
+
+Explanation: BERT (Bidirectional Encoder Representations from Transformers) uses Transformer encoders with masked language modeling to attend to both left and right context simultaneously. This bidirectional context allows it to build richer contextualized word representations than unidirectional models.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+BERT stands for:
+
+A. Bidirectional Encoder Representations from Transformers
+B. Binary Encoder for Recursive Trees
+C. Bayesian Embedding Representation Transformer
+D. Best Encoder Representation Tokenizer
+|||
+Answer: A. Bidirectional Encoder Representations from Transformers
+
+Explanation: BERT stands for Bidirectional Encoder Representations from Transformers, a pretrained language representation model that uses Transformer encoder layers to capture context from both left and right simultaneously.
+Exams: SP 2026 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+-Simple Perceptron
+-Multilayer Perceptron
+
+A. Neural Networks
+B. Feed Forward
+C. ANNSoftware
+D. Recurrent
+|||
+Answer: B. Feed Forward
+
+Explanation: Both the Simple Perceptron (single-layer perceptron) and the Multilayer Perceptron (MLP) are Feed Forward neural network architectures, where signals propagate unidirectionally from input to output without recurrent feedback loops.
+Exams: FA 2024 - FE
+===
+[Neural Networks & Deep Learning] (Choose 1 answer)
+Connectionist Approach is widely known as_____________.
+
+A. Statistical
+B. Symbolical
+C. Neural Network
+D. All of the others
+|||
+Answer: C. Neural Network
+
+Explanation: In NLP and AI, the connectionist approach models language and cognition through interconnected networks of processing units, commonly known as neural networks. This contrasts with symbolic (rule-based) and traditional statistical approaches.
+Exams: SU 2023 - TE2
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+Which step typically follows tokenization?
+
+A. Parsing
+B. Stop-word removal
+C. Translation
+D. POS tagging
+|||
+Answer: B. Stop-word removal
+
+Explanation: In a standard NLP text preprocessing pipeline, once raw text is split into individual tokens via tokenization, stop-word removal typically follows to filter out frequent, low-information words (such as 'the', 'is', and 'and') before further normalization or modeling.
+Exams: SP 2026 - FE
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+Following are the basic regular expression patterns, which one is incorrect pattern?
+
+A. Disjunction
+B. Caret
+C. Ranges
+D. Conjunction
+|||
+Answer: D. Conjunction
+
+Explanation: Basic regular expression patterns include disjunction (e.g., [aA] or |), character ranges (e.g., [0-9]), and the caret (^) for negation or start-of-line anchors, whereas conjunction (logical AND) is not a standard basic regex pattern.
+Exams: FA 2024 - FE
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+Which of the following instances the regular expression "\b(one|two|three)\b" can recognize?
+
+A. "one"
+B. "onetwo"
+C. "TWO"
+D. "Onetwothree"
+|||
+Answer: A. "one"
+
+Explanation: The pattern \b(one|two|three)\b matches only the exact standalone lowercase words 'one', 'two', or 'three' delimited by word boundaries. Because regex matching is case-sensitive by default and \b prevents matching inside concatenated words, only "one" is recognized.
+Exams: SU 2024 - TE1
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+A _________, often called a pattern, specifies a set of strings required for a particular purpose. A simple way to specify a finite set of strings is to list its elements or members.
+
+A. Regular Expression
+B. Non regular Expression
+C. Finite Automata
+D. None of the others
+|||
+Answer: A. Regular Expression
+
+Explanation: A regular expression (often called a pattern) specifies a set of strings for matching or searching text, with the simplest finite case defined by listing its member strings.
+Exams: SU 2024 - TE1
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+Which of the following is an advantage of normalizing a word?
+
+A. It guarantees word to be inconsistent
+B. It helps in reducing the randomness in the word
+C. It increases the false negatives
+D. It increases the dimensionality of the input
+|||
+Answer: B. It helps in reducing the randomness in the word
+
+Explanation: Text normalization converts different surface forms of a word into a standard canonical representation, which reduces randomness and surface variability while also lowering input dimensionality.
+Exams: SU 2024 - TE1
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+Regular expressions are combination of simple units as given in options, select incorrect unit.
+
+A. Character or string
+B. Concatenation
+C. Kleen star
+D. Conjunction
+|||
+Answer: D. Conjunction
+
+Explanation: Formal regular expressions are built from characters/strings combined with concatenation, disjunction (union), and the Kleene star. Conjunction (logical AND/intersection) is not one of the basic defining operators of regular expressions.
+Exams: SU 2024 - TE1
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+Which of the following is not a primitive operation of a regular expression?
+
+A. Concatenation
+B. Closure
+C. Union
+D. Projection
+|||
+Answer: D. Projection
+
+Explanation: The three primitive operations of regular expressions are union, concatenation, and Kleene closure. Projection is a relational algebra operation rather than a regular expression primitive.
+Exams: SP 2024 - FE
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+In NLP, The process of removing words like "and", "is", "a", "an", "the" from a sentence is called as
+
+A. Stemming
+B. Lemmatization
+C. Stop word
+D. derivation
+|||
+Answer: C. Stop word
+
+Explanation: Common function words such as "and", "is", "a", "an", and "the" are called stop words, and filtering them out during text preprocessing is stop word removal. Stemming and lemmatization instead reduce words to their root or dictionary base forms.
+Exams: SP 2024 - RE
+===
+[Regular Expressions & Tokenization] (Choose 1 answer)
+What is FSA (Finite State Automata)?
+
+A. Finite state automaton is a model of behavior composed of state, transitions and actions.
+B. This consists of rules which map the two representations to each other. Each rule is described through a finite-state transducer
+C. It takes raw corpus as input and produces a segmentation of the word forms observed in the text.
+D. None of the others
+|||
+Answer: A. Finite state automaton is a model of behavior composed of state, transitions and actions.
+
+Explanation: A Finite State Automaton (FSA) is a computational model of behavior defined by a finite set of states, transitions between states, and associated actions. Option B describes a finite-state transducer (FST) used in two-level morphology, and Option C describes morphological segmentation.
+Exams: SP 2024 - RE
+===
+[Semantics] (Choose 1 answer)
+"Tubers" is a hyponym of _________.
+
+A. Potatoes
+B. Carrots
+C. Roots
+D. Vegetables
+|||
+Answer: D. Vegetables
+
+Explanation: A hyponym is a more specific term whose meaning falls under a broader category (its hypernym). Since tubers are a subcategory of vegetables (while potatoes are a hyponym of tubers, and roots like carrots are a distinct category), "Tubers" is a hyponym of "Vegetables".
+Exams: SP 2026 - FE
+===
+[Semantics] (Choose 1 answer)
+Given that polysemy refers to words having multiple meanings, which model is best suited to address this issue?
+
+A. Convolutional Neural Networks
+B. Random Forest Classifier
+C. Gradient Boosting
+D. All of these
+|||
+Answer: A. Convolutional Neural Networks
+
+Explanation: Among these models, Convolutional Neural Networks (CNNs) are best suited to handle polysemy because sliding convolutional filters over word embeddings capture local n-gram context around a word to disambiguate its meaning. Random Forest and Gradient Boosting rely on flat tabular features and do not natively model surrounding textual context.
+Exams: SP 2026 - FE
+===
+[Semantics] (Choose 1 answer)
+In a language, it is usual to have a word with more than one meaning even within its semantic class (polysemy). Which of the following tasks would help us in choose the right meaning as per the context in which the word is used?
+
+A. Lemmatization
+B. Word Sense Disambiguation
+C. Stemming
+D. Discourse analysis
+|||
+Answer: B. Word Sense Disambiguation
+
+Explanation: Word Sense Disambiguation (WSD) identifies which specific meaning (sense) of a polysemous word is intended based on its surrounding context. Stemming and lemmatization normalize word forms, while discourse analysis examines relationships across larger stretches of text.
+Exams: FA 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+Beverage = coffee - tea - shake, is example of ______
+
+A. Meronymy
+B. Hyponymy
+C. Polysemy
+D. Clines
+|||
+Answer: B. Hyponymy
+
+Explanation: Hyponymy is the semantic 'is-a' (type-of) relationship between a general category (hypernym, like 'beverage') and its more specific subtypes (hyponyms, like 'coffee', 'tea', and 'shake').
+Exams: FA 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+The english words through and threw are examples of__________
+
+A. Automymy
+B. Polysemy
+C. Synonymy
+D. Homophony
+|||
+Answer: D. Homophony
+
+Explanation: "Through" and "threw" are pronounced identically (/θruː/) despite having different spellings and meanings, which is the definition of homophony (homophones).
+Exams: SU 2024 - TE1
+===
+[Semantics] (Choose 1 answer)
+WordNet is the ____________ database
+
+A. Symbol
+B. Word
+C. Lexical
+D. Annotation
+|||
+Answer: C. Lexical
+
+Explanation: WordNet is a large lexical database of English developed at Princeton University. It organizes nouns, verbs, adjectives, and adverbs into sets of cognitive synonyms (synsets) linked by semantic and lexical relations.
+Exams: SU 2024 - TE1
+===
+[Semantics] (Choose 1 answer)
+Dog is hyponym of
+
+A. Forest
+B. Human
+C. Animal
+D. Automobile
+|||
+Answer: C. Animal
+
+Explanation: A hyponym is a word whose meaning is more specific than and included within a broader category (its hypernym). Since every dog is a type of animal, "dog" is a hyponym of "animal".
+Exams: SU 2024 - TE1
+===
+[Semantics] (Choose 1 answer)
+Two words with very closely related meanings
+
+A. Antonyms
+B. Homonyms
+C. Synonyms
+D. Hyponymy
+|||
+Answer: C. Synonyms
+
+Explanation: Synonyms are words that share the same or very closely related meanings in a language. By contrast, antonyms have opposite meanings, homonyms share form with unrelated meanings, and hyponymy captures a specific-to-general ("is-a") hierarchy.
+Exams: SU 2024 - TE1
+===
+[Semantics] (Choose 1 answer)
+Elements of Semantic analysis
+
+A. Hyponymy
+B. Homonymy
+C. Polysemy
+D. Hyponymy, Homonymy, Polysemy
+|||
+Answer: D. Hyponymy, Homonymy, Polysemy
+
+Explanation: Hyponymy (is-a hierarchy), homonymy (same form with unrelated meanings), and polysemy (a single word with multiple related senses) are all core lexical semantic relations examined in semantic analysis.
+Exams: SP 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+The word bank can be (river bank or financial institution) it denotes
+
+A. Antonymy
+B. Polysemy
+C. Homonyms
+D. Synonymy
+|||
+Answer: C. Homonyms
+
+Explanation: Homonyms are words that share the same spelling and pronunciation but have completely unrelated meanings and origins. Because a river bank and a financial institution are semantically unrelated senses of "bank," they are classic examples of homonyms rather than polysemy (which involves related senses).
+Exams: SP 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+Words may have multiple meanings. This leads to what type of ambiguity in NLP?
+
+A. Syntactic ambiguity
+B. Anaphoric ambiguity
+C. Semantic ambiguity
+D. Lexical ambiguity
+|||
+Answer: D. Lexical ambiguity
+
+Explanation: Lexical ambiguity occurs when a single word has multiple possible meanings (polysemy or homonymy), such as 'bank' referring to a financial institution or a riverbank. In contrast, syntactic ambiguity concerns multiple sentence parse structures, anaphoric ambiguity involves unclear pronoun references, and semantic ambiguity arises at the sentence-meaning level.
+Exams: SP 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+____________ transfers linear sequences of words into structures
+
+A. Semantic Analysis
+B. Tokens
+C. Lexical Analysis
+D. Discourse
+|||
+Answer: A. Semantic Analysis
+
+Explanation: Among the given NLP stages, semantic analysis maps linear word sequences into meaningful structured representations showing how words relate to one another (while syntactic analysis/parsing builds grammatical structure, it is not listed). Lexical analysis segments text into tokens, and discourse analysis handles relationships across multiple sentences.
+Exams: SP 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+What scope ambiguity involves?
+
+A. Operators and quantifiers
+B. Parameters and arguments
+C. Tokens
+D. None of Above
+|||
+Answer: A. Operators and quantifiers
+
+Explanation: Scope ambiguity occurs when a sentence contains multiple operators (such as negation or modals) and/or quantifiers (like "every" and "some") whose relative scope can be interpreted in more than one way. For example, "Every student read a book" can mean one single book for all students or a possibly different book per student.
+Exams: SP 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+Operators and quantifiers are primarily responsible for which kind of ambiguity?
+
+A. Scope Ambiguity
+B. Pragmatic Ambiguity
+C. Semantic Ambiguity
+D. None of These
+|||
+Answer: A. Scope Ambiguity
+
+Explanation: Scope ambiguity occurs when logical operators (such as negation) and quantifiers (such as "every" or "some") interact in multiple possible hierarchical orderings, yielding distinct interpretations of the same sentence.
+Exams: SP 2024 - FE
+===
+[Semantics] (Choose 1 answer)
+When the meaning of the words themselves can be misinterpreted then ________ ambiguity occurs.
+
+A. Scope Ambiguity
+B. Pragmatic Ambiguity
+C. Semantic Ambiguity
+D. None of the others
+|||
+Answer: C. Semantic Ambiguity
+
+Explanation: Semantic ambiguity occurs when the meanings of words or phrases themselves can be interpreted in more than one way within a sentence. In contrast, pragmatic ambiguity depends on broader discourse context, and scope ambiguity involves quantifier or operator scope.
+Exams: SP 2024 - RE
+===
+[Semantics] (Choose 1 answer)
+The branches of linguistics that focus on the meaning of a language
+
+A. Semantics & phonology
+B. Semantics & pragmatics
+C. Morphology & pragmatics
+D. Pragmatics & phonology
+|||
+Answer: B. Semantics & pragmatics
+
+Explanation: Semantics studies the literal meaning of words and sentences, while pragmatics studies how context shapes intended meaning. Phonology focuses on sound systems and morphology focuses on word structure.
+Exams: SP 2024 - RE
+===
+[Semantics] (Choose 1 answer)
+two or more words with the same form and related meanings by extension (foot of a person, of a bed, of a mountain); based on similarity
+
+A. Metonymy
+B. hyponymy
+C. polysemy
+D. hyponym
+|||
+Answer: C. polysemy
+
+Explanation: Polysemy refers to a single word form having multiple related meanings extended through similarity, such as the 'foot' of a person, a bed, or a mountain. By contrast, metonymy links concepts by contextual association, and hyponymy describes hierarchical 'is-a' relationships.
+Exams: SP 2024 - RE
+===
+[Speech & Audio] (Choose 1 answer)
+Given a sound clip of a person or people speaking, determine the textual representation of the speech.
+
+A. Text-to-speech
+B. Speech-to-text
+C. Text Summarization
+D. Text Classification
+|||
+Answer: B. Speech-to-text
+
+Explanation: Speech-to-text (automatic speech recognition) converts spoken audio clips into their corresponding written text, whereas text-to-speech generates audio from text.
+Exams: FA 2024 - FE
+===
+[Speech & Audio] (Choose 1 answer)
+Given a sound clip of a person or people speaking, determine the textual representation of the speech.
+
+A. Text-to-speech
+B. Speech-to-text
+C. All of the mentioned
+D. None of the others
+|||
+Answer: B. Speech-to-text
+
+Explanation: Speech-to-text (also known as automatic speech recognition) converts spoken audio into its written textual representation, whereas text-to-speech synthesizes audio from text.
+Exams: SP 2024 - FE
+===
+[Syntax & Parsing] (Choose 1 answer)
+Syntactical analysis is done at ____________level
+
+A. Sentence
+B. Word
+C. Lexicon
+D. Symbol
+|||
+Answer: A. Sentence
+
+Explanation: Syntactic (syntactical) analysis parses how words combine into grammatically valid phrases and clauses, so it operates at the sentence level rather than the word or symbol level.
+Exams: SU 2024 - TE1
+===
+[Syntax & Parsing] (Choose 1 answer)
+The words are transformed into the structure to show how the words are related to each other. This process is called as ___________
+
+A. Syntax Analysis
+B. Semantic Analysis
+C. Lexical Analysis
+D. Pragmatic Analysis
+|||
+Answer: A. Syntax Analysis
+
+Explanation: Syntax analysis (parsing) transforms a sequence of words into a grammatical structure, such as a parse tree, to represent how the words relate to one another syntactically.
+Exams: SU 2024 - TE1
+===
+[Syntax & Parsing] (Choose 1 answer)
+Software designed for taking input data(text) and give structural representation of the input after checking the correct syntax or grammar is
+
+A. Compiler
+B. Parser
+C. Painter
+D. Easydraw
+|||
+Answer: B. Parser
+
+Explanation: A parser takes input text, checks it against formal grammatical rules for correct syntax, and builds a structural representation such as a parse tree.
+Exams: SP 2024 - FE
+===
+[Syntax & Parsing] (Choose 1 answer)
+Syntactic analysis or parsing may be defined as the process of ________ the ________ of symbols in Natural language conforming to the rules of formal grammar.
+
+A. Analyzing & Strings
+B. Defining & Groups
+C. Reducing & Arrays
+D. Reviewing & Letters
+|||
+Answer: A. Analyzing & Strings
+
+Explanation: Syntactic analysis (parsing) is defined as the process of analyzing strings of symbols in natural language according to the rules of a formal grammar. This determines whether a sentence is grammatically valid and uncovers its syntactic structure.
+Exams: SP 2024 - RE
+===
+[Syntax & Parsing] (Choose 1 answer)
+This involves analysis of the words in a sentence by following the grammatical structure of the sentence.
+
+A. Tokens
+B. Lexical Analysis
+C. Discourse
+D. Syntax Analysis
+|||
+Answer: D. Syntax Analysis
+
+Explanation: Syntax analysis examines how words in a sentence are arranged and related according to grammatical rules. By contrast, lexical analysis segments text into tokens and discourse analysis studies connections across multiple sentences.
+Exams: SP 2024 - RE
+===
+[Syntax & Parsing] (Choose 1 answer)
+It focuses about the proper ordering of words which can affect its meaning.
+
+A. Syntax Analysis
+B. Semantic Analysis
+C. Lexical Analysis
+D. Pragmatic Analysis
+|||
+Answer: A. Syntax Analysis
+
+Explanation: Syntax analysis (syntactic parsing) examines the grammatical structure and proper ordering of words in a sentence, which directly determines how words combine to convey meaning. Lexical analysis breaks text into tokens, semantic analysis interprets literal meaning, and pragmatic analysis considers broader context.
+Exams: SU 2023 - TE2
+===
+[Syntax & Parsing] (Choose 1 answer)
+In the sentence, "They bought a blue house", the underlined part (a blue house) is an example of _________.
+
+A. Noun phrase
+B. Verb phrase
+C. Prepositional phrase
+D. Adverbial phrase
+|||
+Answer: A. Noun phrase
+
+Explanation: The constituent "a blue house" is a noun phrase (NP) headed by the noun "house" with the determiner "a" and adjective modifier "blue". In the sentence, it functions as the direct object of the verb "bought".
+Exams: SU 2023 - TE2
+===
+[Syntax & Parsing] (Choose 1 answer)
+Which of the text parsing techniques can be used for noun phrase detection, verb phrase detection, subject detection, and object detection in NLP.
+
+A. Part of speech tagging
+B. Skip Gram and N-Gram extraction
+C. Continuous Bag of Words
+D. Dependency Parsing and Constituency Parsing
+|||
+Answer: D. Dependency Parsing and Constituency Parsing
+
+Explanation: Constituency parsing decomposes sentences into hierarchical sub-phrases (such as noun phrases and verb phrases), while dependency parsing identifies grammatical relations like subject and object between words. POS tagging only labels individual tokens, and Skip-Gram/CBOW are word embedding architectures.
+Exams: SU 2023 - TE2
+===
+[Text Classification] (Choose 1 answer)
+Which models are suitable for classifying tweet sentiment based on the provided context?
+
+A. None of the above
+B. Naive Bayes
+C. SVM
+D. Naive Bayes and SVM
+|||
+Answer: D. Naive Bayes and SVM
+
+Explanation: Both Naive Bayes and Support Vector Machines (SVM) are classic supervised classifiers well-suited for tweet sentiment analysis. Naive Bayes offers a fast probabilistic baseline for bag-of-words features, while SVM finds effective decision boundaries in high-dimensional sparse text representations.
+Exams: SP 2026 - FE
+===
+[Text Classification] (Choose 1 answer)
+What is the correct formula for the cost function (log loss) in logistic regression?
+
+A. L = -∑_(j=1)^c y_j log(ŷ_j)
+B. J = -1/m ∑_(i=1)^m [∑_(j=1)^c y_j^((i)) log(ŷ_j^((i)))] where m, c, y_j^((i)), ŷ_j^((i)) denote number of examples, number of classes, ground-truth label, and predicted probability, respectively.
+C. ŷ = σ(w^T x + b), where σ(z) = 1/(1 + e^(-z))
+D. L = ∑_(j=1)^c y_j log(ŷ_j)
+|||
+Answer: B. J = -1/m ∑_(i=1)^m [∑_(j=1)^c y_j^((i)) log(ŷ_j^((i)))] where m, c, y_j^((i)), ŷ_j^((i)) denote number of examples, number of classes, ground-truth label, and predicted probability, respectively.
+
+Explanation: The cost function J (log loss / cross-entropy) averages the negative log-likelihood over all m training examples and c classes. Option A gives only the single-example loss L, option D omits the negative sign, and option C is the sigmoid hypothesis function rather than the cost function.
+Exams: SP 2026 - FE
+===
+[Text Classification] (Choose 1 answer)
+In the process of sentiment analysis, the terms are assigned as positive or negative using _______________
+
+A. topic modeling
+B. stemming
+C. term by document matrix
+D. positive and negative words dictionaries
+|||
+Answer: D. positive and negative words dictionaries
+
+Explanation: In lexicon-based sentiment analysis, terms are assigned positive or negative polarity using predefined sentiment lexicons (positive and negative word dictionaries). Stemming, topic modeling, and term-document matrices are text preprocessing or representation techniques that do not assign sentiment polarity.
+Exams: SP 2026 - FE
+===
+[Text Classification] (Choose 1 answer)
+Dictionary, Lexicon, Machine Learning/Statistical and Concept-based
+
+A. 3 Categories of clustering
+B. 4 Approaches to Sentiment Analysis
+C. Applications of neural networks
+D. Distance measure of similarity
+|||
+Answer: B. 4 Approaches to Sentiment Analysis
+
+Explanation: Dictionary-based, lexicon-based, machine learning/statistical, and concept-based methods are the four standard approaches to sentiment analysis. These techniques classify the polarity or opinion expressed in text using curated word lists, statistical models, or semantic concepts.
+Exams: FA 2024 - FE
+===
+[Text Classification] (Choose 1 answer)
+Which of the following features can be used for accuracy improvement of a classification model?
+
+A. Frequency count of terms
+B. Vector Notation of sentence
+C. Part of Speech Tag
+D. Dependency Grammar
+E. All of the others
+|||
+Answer: E. All of the others
+
+Explanation: Term frequency counts, sentence vectors, POS tags, and dependency grammar features all provide useful statistical or syntactic signals that can improve a text classification model's accuracy.
+Exams: FA 2024 - FE
+===
+[Text Classification] (Choose 1 answer)
+Which is not type of Sentiment Analysis?
+
+A. Emotion Detection
+B. Aspect based
+C. Word based
+D. Bilingual
+|||
+Answer: D. Bilingual
+
+Explanation: Standard categories of sentiment analysis include emotion detection, aspect-based, and lexicon/word-based analysis; 'Bilingual' is not a standard type of sentiment analysis.
+Exams: SP 2024 - RE
+===
+[Text Classification] (Choose 1 answer)
+- Cluster analysis: category of unsupervised learning techniques that allow us to discover hidden structures in data where we do not know right answer up front
+- Goal: find natural groupings in data such that items in the same cluster are more similar to each other than those in different clusters
+- K-Means is most popular clustering
+
+A. How multi-layer perceptron (MLP) functions (steps)
+B. Concept-based Approach (what, how, weaknesses)
+C. K-Means Clustering (define clustering and goal)
+D. Dictionary-based/Keyword Spotting (what, how, weaknesses)
+|||
+Answer: C. K-Means Clustering (define clustering and goal)
+
+Explanation: The description defines cluster analysis as an unsupervised learning technique for discovering natural groupings in unlabeled data and explicitly highlights K-Means as the most popular clustering method. This directly matches "K-Means Clustering (define clustering and goal)."
+Exams: SU 2023 - TE2
+===
+[Topic Modeling (LDA)] (Choose 1 answer)
+What do the alpha and beta hyperparameters represent in the Latent Dirichlet Allocation (LDA) model for text classification?
+
+A. Alpha: density of topics generated within documents, beta: density of terms generated within topics
+B. Alpha: number of topics within documents, beta: number of terms within topics
+C. Alpha: density of terms generated within topics, beta: density of topics generated within terms
+D. Alpha: number of topics within documents, beta: number of terms within topics
+|||
+Answer: A. Alpha: density of topics generated within documents, beta: density of terms generated within topics
+
+Explanation: In Latent Dirichlet Allocation (LDA), alpha is the Dirichlet prior controlling the density (sparsity) of topics within each document, while beta controls the density of words/terms within each topic. Higher values produce more uniform mixtures, whereas lower values produce sparser distributions.
+Exams: SP 2026 - FE
+===
+[Word Embeddings] (Choose 1 answer)
+In the CBOW (Continuous Bag-of-Words) model, the neural network predicts
+
+A. The context words given a target word
+B. The target word given surrounding context words
+C. The most frequent word in a corpus
+D. Word embeddings for all possible n-grams
+|||
+Answer: B. The target word given surrounding context words
+
+Explanation: In Word2Vec's Continuous Bag-of-Words (CBOW) architecture, the neural network predicts the target (center) word from its surrounding context words, whereas Skip-gram does the reverse.
+Exams: SP 2026 - FE
+===
+[Word Embeddings] (Choose 1 answer)
+Which of the following best describes the purpose of word embeddings in Natural Language Processing?
+
+A. To store words in a dictionary for fast lookup
+B. To represent words as dense vectors that capture semantic and syntactic relationships.
+C. To count the frequency of words in a text corpus.
+D. To translate words from one language to another.
+|||
+Answer: B. To represent words as dense vectors that capture semantic and syntactic relationships.
+
+Explanation: Word embeddings map words into continuous, dense vector representations so that words with similar meanings or grammatical roles have similar vector positions.
+Exams: SP 2026 - FE
+===
+[Word Embeddings] (Choose 1 answer)
+SVD, PCA
+
+A. What does a co-occurence matrix look like?
+B. Types of Prediction embeddings
+C. What are some examples of co-occurence matrix technologies?
+D. Word2vec is not a single algorithm but a combination of two techniques
+|||
+Answer: C. What are some examples of co-occurence matrix technologies?
+
+Explanation: Singular Value Decomposition (SVD) and Principal Component Analysis (PCA) are matrix factorization and dimensionality-reduction techniques applied to word co-occurrence matrices to produce frequency-based word embeddings. They contrast with prediction-based embeddings such as Word2Vec (CBOW and Skip-gram).
+Exams: SU 2024 - TE1
+===
+[Word Embeddings] (Choose 1 answer)
+Every word is a row, every word is a column, the number isthe number of times the two words occur in the same context
+
+A. CountVector could also be a
+B. What are some examples of co-occurence matrix technologies?
+C. Two types of word embeddings
+D. What does a co-occurence matrix look like?
+|||
+Answer: D. What does a co-occurence matrix look like?
+
+Explanation: A word co-occurrence matrix is a vocabulary-by-vocabulary table where each row and column corresponds to a word and each cell stores how often the two words appear together in the same context window.
+Exams: SU 2024 - TE1
+===
+[Word Embeddings] (Choose 1 answer)
+Dissimilarity between words expressed using cosine similarity will have values significantly higher than 0.5
+
+A. True
+B. False
+|||
+Answer: B. False
+
+Explanation: Cosine similarity measures how similar two word vectors are, where values closer to 1 (such as above 0.5) indicate high similarity rather than dissimilarity. Dissimilar words have low cosine similarity values, near 0 or negative.
+Exams: SP 2024 - FE
+===
+[Word Embeddings] (Choose 1 answer)
+It is not word embedding library
+
+A. Word2vec
+B. Glove
+C. Fasttext
+D. TextBlog
+|||
+Answer: D. TextBlog
+
+Explanation: Word2vec, GloVe, and FastText are all well-known word embedding methods/libraries that map words to dense vector representations. TextBlob (spelled "TextBlog" in the option) is a general-purpose Python NLP library for tasks like sentiment analysis and POS tagging, not a word embedding library.
+Exams: SP 2024 - RE
