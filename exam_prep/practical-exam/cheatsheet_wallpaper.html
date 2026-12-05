@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NLP301c Practical Exam Reference</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #171716;
+    color: #d7d4cd;
+    font-family: 'Consolas', monospace;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Safe margins: left 104px for desktop icons, bottom 74px for taskbar */
+  .sheet {
+    width: 1920px;
+    height: 1080px;
+    padding: 26px 34px 74px 104px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  /* Plain editorial header */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #383733;
+    flex-shrink: 0;
+  }
+  .topbar h1 {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #ece9e1;
+  }
+  .topbar h1 span {
+    color: #8c8980;
+    font-weight: 400;
+    margin-left: 10px;
+    font-size: 13px;
+  }
+  .meta {
+    font-size: 12px;
+    color: #939087;
+  }
+  .meta strong {
+    color: #d6b272;
+    font-weight: 600;
+  }
+
+  /* 3 flat columns separated by subtle vertical hairlines */
+  .cols {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1.04fr 1.08fr 1.02fr;
+    gap: 0;
+  }
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 0;
+    padding-right: 22px;
+    border-right: 1px solid #292926;
+  }
+  .col + .col {
+    padding-left: 22px;
+  }
+  .col:last-child {
+    padding-right: 0;
+    border-right: none;
+  }
+
+  /* Section */
+  .sec {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .sec-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #2e2d29;
+  }
+  .sec-title {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #e9e6de;
+  }
+  .sec-title .idx {
+    color: #c8a263;
+    margin-right: 6px;
+    font-family: 'Consolas', monospace;
+  }
+  .sec-sub {
+    font-size: 11px;
+    color: #77746c;
+  }
+
+  /* Tables: flat, hairline rules, no boxes */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.6px;
+    line-height: 1.38;
+  }
+  td {
+    padding: 2.5px 4px 2.5px 0;
+    border-bottom: 1px solid #22221f;
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+  td.k {
+    color: #e4e1d8;
+    white-space: nowrap;
+    padding-right: 12px;
+  }
+  td.v {
+    color: #9e9b91;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11.7px;
+  }
+  td.v b { color: #d7d4cd; font-weight: 600; }
+
+  .tok-table td:nth-child(1), .tok-table td:nth-child(3) {
+    color: #d6b272;
+    white-space: nowrap;
+    padding-right: 8px;
+  }
+  .tok-table td:nth-child(2) {
+    color: #9e9b91;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11.5px;
+    padding-right: 14px;
+    border-right: 1px solid #262623;
+  }
+  .tok-table td:nth-child(3) { padding-left: 12px; }
+  .tok-table td:nth-child(4) {
+    color: #9e9b91;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11.5px;
+  }
+
+  /* Flat code blocks — no cards, just a quiet left rule */
+  pre {
+    font-family: 'Consolas', monospace;
+    font-size: 11.7px;
+    line-height: 1.44;
+    color: #d7d4cd;
+    padding: 2px 0 2px 10px;
+    border-left: 2px solid #2d2c28;
+    white-space: pre;
+    overflow: hidden;
+  }
+
+  .label {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: #7d7a72;
+    margin-top: 3px;
+  }
+
+  /* Restrained, low-saturation editor syntax highlighting (warm earth tones) */
+  .kw  { color: #cf8a72; }   /* muted terracotta */
+  .fn  { color: #d6b272; }   /* warm ochre */
+  .str { color: #9eb384; }   /* muted sage */
+  .rx  { color: #8fb4a8; }   /* muted slate-teal */
+  .cm  { color: #6e6c64; }   /* quiet gray comment */
+
+  /* Inline code without pill boxes */
+  code {
+    font-family: 'Consolas', monospace;
+    font-size: 11.4px;
+    color: #e4e1d8;
+  }
+
+  /* Plain understated note */
+  .warn {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11.6px;
+    line-height: 1.38;
+    color: #c9b592;
+    padding-left: 10px;
+    border-left: 2px solid #a8874f;
+  }
+  .warn b { color: #e2c185; }
+
+  /* Traps list */
+  .traps {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11.9px;
+    line-height: 1.4;
+    color: #b4b1a7;
+  }
+  .traps li {
+    padding-left: 12px;
+    position: relative;
+  }
+  .traps li::before {
+    content: "-";
+    position: absolute;
+    left: 0;
+    color: #cf8a72;
+    font-family: 'Consolas', monospace;
+  }
+  .traps b { color: #e8e5dd; font-weight: 600; }
+
+  .submit {
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 1px solid #35302c;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11.8px;
+    line-height: 1.45;
+    color: #c9a69a;
+  }
+  .submit b { color: #e0967e; }
+  .submit code { color: #ece9e1; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="topbar">
+    <h1>NLP301c Practical Exam Reference<span>Python strings, re, collections, NLTK, spaCy, TF-IDF</span></h1>
+    <div class="meta">SU23–SP26 &nbsp;|&nbsp; 4 Qs (2+2+3+3 = 10 pts) &nbsp;|&nbsp; <strong>YourName_RollNo_NLP301c / Q1–Q4.py</strong></div>
+  </div>
+
+  <div class="cols">
+
+    <!-- COLUMN 1 -->
+    <div class="col">
+      <div class="sec">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">01</span>Strings &amp; Built-ins</div>
+          <div class="sec-sub">str, string</div>
+        </div>
+        <table>
+          <tr><td class="k">.lower() .upper() .title()</td><td class="v">Normalize letter case</td></tr>
+          <tr><td class="k">.strip() / .strip(".,!?")</td><td class="v">Trim outer spaces or given chars</td></tr>
+          <tr><td class="k">.split() / .split(",")</td><td class="v">Whitespace (collapses) / exact sep</td></tr>
+          <tr><td class="k">" ".join(text.split())</td><td class="v"><b>Normalize messy spaces</b></td></tr>
+          <tr><td class="k">s.replace(a, b)</td><td class="v">Replace all <code>a</code> with <code>b</code></td></tr>
+          <tr><td class="k">str.maketrans("","",string.punctuation)</td><td class="v">Use in <code>s.translate(...)</code></td></tr>
+          <tr><td class="k">s[::-1] / w[:k] / w[-k:]</td><td class="v">Reverse (<code>s==s[::-1]</code>) / slice</td></tr>
+          <tr><td class="k">.isalpha() .isdigit() .isalnum()</td><td class="v">Letters / digits / alnum (no punct)</td></tr>
+          <tr><td class="k">.islower() .isupper() .isspace()</td><td class="v">All lower / all upper / whitespace</td></tr>
+          <tr><td class="k">.startswith(("a","b")) .endswith(...)</td><td class="v">Prefix or suffix (accepts tuple)</td></tr>
+          <tr><td class="k">s.find(x) / s.count(x) / len(x)</td><td class="v">First idx (<code>-1</code>) / count / length</td></tr>
+        </table>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">02</span>Counting, Sorting &amp; Sets</div>
+          <div class="sec-sub">collections</div>
+        </div>
+<pre><span class="kw">from</span> collections <span class="kw">import</span> Counter, defaultdict
+c = <span class="fn">Counter</span>(words)                    <span class="cm"># {'dog': 3, 'cat': 1}</span>
+c.<span class="fn">most_common</span>(3)                      <span class="cm"># top-3 [(word, cnt), ...]</span>
+<span class="fn">dict</span>(<span class="fn">sorted</span>(c.<span class="fn">items</span>()))               <span class="cm"># sorted A->Z by key</span>
+<span class="fn">sorted</span>(c, key=<span class="kw">lambda</span> w: (-c[w], w))   <span class="cm"># freq DESC, tie A->Z</span>
+<span class="fn">sorted</span>(c, key=<span class="kw">lambda</span> w: c[w])         <span class="cm"># freq ASC</span>
+<span class="fn">any</span>(v &gt; 3 <span class="kw">for</span> v <span class="kw">in</span> c.<span class="fn">values</span>())        <span class="cm"># any word &gt; 3x? (spam)</span>
+<span class="fn">all</span>(w.<span class="fn">isalpha</span>() <span class="kw">for</span> w <span class="kw">in</span> words)       <span class="cm"># all letters-only?</span>
+<span class="fn">Counter</span>(w1) == <span class="fn">Counter</span>(w2)            <span class="cm"># same freqs / anagram</span>
+<span class="fn">max</span>(words, key=<span class="fn">len</span>, default=<span class="str">""</span>)       <span class="cm"># longest (tie -> FIRST)</span>
+<span class="cm"># sets: s1 &amp; s2 (common), s1 | s2 (union), s1 - s2 (diff)</span>
+jaccard = <span class="fn">len</span>(s1 &amp; s2) / <span class="fn">len</span>(s1 | s2) <span class="kw">if</span> (s1 | s2) <span class="kw">else</span> 0.0
+g = <span class="fn">defaultdict</span>(<span class="fn">list</span>)                 <span class="cm"># group by length:</span>
+<span class="kw">for</span> w <span class="kw">in</span> words: g[<span class="fn">len</span>(w)].<span class="fn">append</span>(w)</pre>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">03</span>Dedup (Order-Preserving) &amp; N-Grams</div>
+          <div class="sec-sub">dict.fromkeys, zip</div>
+        </div>
+        <div class="warn"><b>Note:</b> Never use <code>list(set(xs))</code> when order of first appearance matters — <code>set</code> scrambles order.</div>
+<pre><span class="cm"># preserve first appearance (Python 3.7+)</span>
+unique = <span class="fn">list</span>(<span class="fn">dict</span>.<span class="fn">fromkeys</span>(words))
+<span class="cm"># explicit seen-set (combine with filter/transform)</span>
+seen, out = <span class="fn">set</span>(), []
+<span class="kw">for</span> w <span class="kw">in</span> words:
+    <span class="kw">if</span> w <span class="kw">not in</span> seen: seen.<span class="fn">add</span>(w); out.<span class="fn">append</span>(w)
+<span class="cm"># repeated items (freq &gt; 1), order-preserving, no dupes</span>
+c = <span class="fn">Counter</span>(xs)
+rep = <span class="fn">list</span>(<span class="fn">dict</span>.<span class="fn">fromkeys</span>(x <span class="kw">for</span> x <span class="kw">in</span> xs <span class="kw">if</span> c[x] &gt; 1))
+has_dup = <span class="fn">len</span>(xs) != <span class="fn">len</span>(<span class="fn">set</span>(xs))     <span class="cm"># bool duplicate check</span>
+<span class="cm"># bigrams &amp; general n-grams</span>
+bi = [<span class="str">f"</span>{a} {b}<span class="str">"</span> <span class="kw">for</span> a, b <span class="kw">in</span> <span class="fn">zip</span>(words, words[1:])]
+ng = [<span class="str">" "</span>.<span class="fn">join</span>(words[i:i+n]) <span class="kw">for</span> i <span class="kw">in</span> <span class="fn">range</span>(<span class="fn">len</span>(words)-n+1)]
+n_uniq_bi = <span class="fn">len</span>(<span class="fn">set</span>(<span class="fn">zip</span>(words, words[1:])))</pre>
+      </div>
+    </div>
+
+    <!-- COLUMN 2 -->
+    <div class="col">
+      <div class="sec">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">04</span>Regular Expressions</div>
+          <div class="sec-sub">import re  (use raw r"...")</div>
+        </div>
+        <div class="label">Core functions</div>
+<pre><span class="kw">import</span> re
+re.<span class="fn">findall</span>(<span class="rx">r"\d+"</span>, <span class="str">"Order 42 has 7"</span>)            <span class="cm"># ['42', '7']</span>
+re.<span class="fn">findall</span>(<span class="rx">r"@([A-Za-z0-9]+)"</span>, <span class="str">"Hi @a &amp; @b"</span>)   <span class="cm"># ['a','b'] (group only)</span>
+re.<span class="fn">sub</span>(<span class="rx">r"[.,!?]"</span>, <span class="str">""</span>, <span class="str">"Wait, really?!"</span>)         <span class="cm"># "Wait really"</span>
+re.<span class="fn">sub</span>(<span class="rx">r"[^\w\s]"</span>, <span class="str">""</span>, text)                   <span class="cm"># strip all punct</span>
+[s.<span class="fn">strip</span>() <span class="kw">for</span> s <span class="kw">in</span> re.<span class="fn">split</span>(<span class="rx">r"[.!?]+"</span>, t) <span class="kw">if</span> s.<span class="fn">strip</span>()]
+m = re.<span class="fn">search</span>(pat, s, re.I)                    <span class="cm"># first match (ignore case)</span>
+<span class="fn">bool</span>(re.<span class="fn">fullmatch</span>(<span class="rx">r"[A-Za-z]\w*"</span>, tok))         <span class="cm"># whole string matches</span></pre>
+
+        <div class="label">Tokens</div>
+        <table class="tok-table">
+          <tr><td>[a-z] [^a-z]</td><td>in / not in set</td><td>+ * ? +?</td><td>1+ / 0+ / 0-1 / lazy</td></tr>
+          <tr><td>\d \w \s</td><td>digit / word / space</td><td>{n} {n,} {n,m}</td><td>exact / &ge;n / range</td></tr>
+          <tr><td>\D \W \S</td><td>non-digit/word/space</td><td>^ $ \b</td><td>start / end / boundary</td></tr>
+          <tr><td>(...) (?:...)</td><td>capture / non-cap</td><td>a|b (.)\1+</td><td>or / repeated char 2+</td></tr>
+        </table>
+
+        <div class="label">Common exam patterns</div>
+<pre><span class="cm"># emails (must have @ and at least one . after @)</span>
+re.<span class="fn">findall</span>(<span class="rx">r"\b[\w.+-]+@[\w-]+\.[\w.-]+\b"</span>, text)
+<span class="cm"># urls</span>
+re.<span class="fn">findall</span>(<span class="rx">r"https?://\S+|www\.\S+"</span>, text)
+<span class="cm"># #hashtags (letter first after #, strip #)</span>
+re.<span class="fn">findall</span>(<span class="rx">r"#([A-Za-z][A-Za-z0-9]*)\b"</span>, text)
+<span class="cm"># @usernames (strip @)  /  $Tags (letters only, keep $)</span>
+re.<span class="fn">findall</span>(<span class="rx">r"@([A-Za-z0-9_]+)"</span>, text)
+re.<span class="fn">findall</span>(<span class="rx">r"\$[A-Za-z]+\b"</span>, text)
+<span class="cm"># capitalized ('Apple', skips 'AI')  /  ALL-CAPS acronyms</span>
+re.<span class="fn">findall</span>(<span class="rx">r"\b[A-Z][a-z]+\b"</span>, text)
+re.<span class="fn">findall</span>(<span class="rx">r"\b[A-Z]{2,}\b"</span>, text)
+<span class="cm"># multi-word Title Case (2+ words, e.g. 'Data Scientist')</span>
+re.<span class="fn">findall</span>(<span class="rx">r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+)+\b"</span>, text)
+<span class="cm"># ints &amp; floats (use (?:...)!)  /  dates</span>
+re.<span class="fn">findall</span>(<span class="rx">r"-?\d+(?:\.\d+)?"</span>, text)
+re.<span class="fn">findall</span>(<span class="rx">r"\b\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b"</span>, text)
+<span class="cm"># letter-only words  /  collapse repeated chars ("heyyy"->"hey")</span>
+re.<span class="fn">findall</span>(<span class="rx">r"[A-Za-z]+"</span>, text)
+re.<span class="fn">sub</span>(<span class="rx">r"(.)\1+"</span>, <span class="rx">r"\1"</span>, text)</pre>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">05</span>PE File Skeleton</div>
+          <div class="sec-sub">Q1.py .. Q4.py</div>
+        </div>
+<pre><span class="kw">import</span> re
+<span class="kw">from</span> collections <span class="kw">import</span> Counter
+
+<span class="kw">def</span> <span class="fn">solve</span>(text: <span class="fn">str</span>):
+    <span class="cm"># 1. clean -> 2. tokenize/extract -> 3. filter/count -> 4. return</span>
+    <span class="kw">pass</span>
+
+<span class="kw">if</span> __name__ == <span class="str">"__main__"</span>:
+    <span class="fn">print</span>(<span class="fn">solve</span>(<span class="str">"sample input"</span>))</pre>
+      </div>
+    </div>
+
+    <!-- COLUMN 3 -->
+    <div class="col">
+      <div class="sec">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">06</span>NLTK, spaCy, TF-IDF &amp; File I/O</div>
+          <div class="sec-sub">older-style PE backup</div>
+        </div>
+<pre><span class="cm"># NLTK</span>
+<span class="kw">import</span> nltk
+<span class="kw">from</span> nltk.tokenize <span class="kw">import</span> word_tokenize, wordpunct_tokenize, \
+                          sent_tokenize, RegexpTokenizer
+<span class="kw">from</span> nltk.probability <span class="kw">import</span> FreqDist
+<span class="kw">from</span> nltk.corpus <span class="kw">import</span> stopwords
+<span class="kw">from</span> nltk.stem <span class="kw">import</span> PorterStemmer, WordNetLemmatizer
+
+<span class="fn">word_tokenize</span>(<span class="str">"Can't."</span>)             <span class="cm"># ['Ca', "n't", '.']</span>
+<span class="fn">wordpunct_tokenize</span>(<span class="str">"Can't."</span>)        <span class="cm"># ['Can', "'", 't', '.']</span>
+<span class="fn">sent_tokenize</span>(<span class="str">"Hi! How are you?"</span>)   <span class="cm"># ['Hi!', 'How are you?']</span>
+<span class="fn">RegexpTokenizer</span>(<span class="rx">r"\w+"</span>).<span class="fn">tokenize</span>(s) <span class="cm"># word tokens, no punct</span>
+<span class="fn">FreqDist</span>(words).<span class="fn">most_common</span>(5)      <span class="cm"># Counter + .plot()</span>
+stop = <span class="fn">set</span>(stopwords.<span class="fn">words</span>(<span class="str">"english"</span>))
+<span class="fn">PorterStemmer</span>().<span class="fn">stem</span>(<span class="str">"running"</span>)     <span class="cm"># "run"</span>
+<span class="fn">WordNetLemmatizer</span>().<span class="fn">lemmatize</span>(<span class="str">"running"</span>, pos=<span class="str">"v"</span>)  <span class="cm"># n/v/a/r</span>
+nltk.<span class="fn">pos_tag</span>(words)                 <span class="cm"># NN* VB* JJ* RB* PRP</span>
+<span class="fn">list</span>(nltk.<span class="fn">ngrams</span>(words, 2))         <span class="cm"># tuple n-grams</span>
+
+<span class="cm"># spaCy</span>
+<span class="kw">import</span> spacy; nlp = spacy.<span class="fn">load</span>(<span class="str">"en_core_web_sm"</span>); doc = <span class="fn">nlp</span>(text)
+nouns  = [t.text <span class="kw">for</span> t <span class="kw">in</span> doc <span class="kw">if</span> t.pos_ <span class="kw">in</span> (<span class="str">"NOUN"</span>, <span class="str">"PROPN"</span>)]
+lemmas = [t.lemma_ <span class="kw">for</span> t <span class="kw">in</span> doc <span class="kw">if not</span> t.is_stop <span class="kw">and not</span> t.is_punct]
+ents   = [(e.text, e.label_) <span class="kw">for</span> e <span class="kw">in</span> doc.ents]  <span class="cm"># PERSON/ORG/GPE</span>
+
+<span class="cm"># TF-IDF &amp; cosine similarity (sklearn)</span>
+<span class="kw">from</span> sklearn.feature_extraction.text <span class="kw">import</span> TfidfVectorizer
+<span class="kw">from</span> sklearn.metrics.pairwise <span class="kw">import</span> cosine_similarity
+X = <span class="fn">TfidfVectorizer</span>().<span class="fn">fit_transform</span>([d1, d2])
+sim = <span class="fn">cosine_similarity</span>(X[0], X[1])[0, 0]
+
+<span class="cm"># File I/O</span>
+<span class="kw">with</span> <span class="fn">open</span>(<span class="str">"in.txt"</span>, <span class="str">"r"</span>, encoding=<span class="str">"utf-8"</span>) <span class="kw">as</span> f: txt = f.<span class="fn">read</span>()
+<span class="kw">with</span> <span class="fn">open</span>(<span class="str">"out.txt"</span>, <span class="str">"w"</span>, encoding=<span class="str">"utf-8"</span>) <span class="kw">as</span> f: f.<span class="fn">write</span>(txt)</pre>
+      </div>
+
+      <div class="sec" style="flex:1;">
+        <div class="sec-head">
+          <div class="sec-title"><span class="idx">07</span>Traps &amp; Submission</div>
+          <div class="sec-sub">check before turning in</div>
+        </div>
+        <ul class="traps">
+          <li><b>Punctuation order:</b> Strip punct before <code>len(w)</code> / <code>.islower()</code> / counting — except when invalid punct disqualifies a token (<code>item#4</code>: split whitespace first, then check <code>w.isalnum()</code>).</li>
+          <li><b><code>re.split</code> empty strings:</b> Splitting on <code>[.!?]+</code> leaves trailing <code>""</code>; always filter with <code>if s.strip()</code>.</li>
+          <li><b><code>re.findall</code> groups:</b> Any <code>(...)</code> returns only group text; use <code>(?:...)</code> for non-capturing groups.</li>
+          <li><b>Acronyms vs capitalized:</b> Use <code>\b[A-Z][a-z]+\b</code> (not <code>w[0].isupper()</code>) to skip <code>AI</code> / <code>NLP</code>.</li>
+          <li><b>Tie-breaks &amp; empty input:</b> <code>max(words, key=len, default="")</code> returns the first longest word; guard <code>len == 0</code> before dividing.</li>
+          <li><b>Preserve order:</b> Never pass through <code>set()</code> when order of first appearance matters; use <code>list(dict.fromkeys(...))</code>.</li>
+        </ul>
+        <div class="submit">
+          <b>Wrong format = 0 pts:</b> Folder <code>YourName_YourRollNumber_NLP301c</code> (e.g. <code>HungNT_SE09234_NLP301c</code>) containing <code>Q1.py</code>, <code>Q2.py</code>, <code>Q3.py</code>, <code>Q4.py</code>.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

@@ -1,9 +1,10 @@
 import re
+from collections import Counter
 
-def q1(string: str) -> dict:
-    mstring = string.lower().strip()
-    mstring = re.findall(r'[^.,!?]', mstring)
-    print(mstring)
+def count_words(test: str) -> dict:
+    clean = re.sub(r'[.,!?]', '', test.lower().strip())
+    words = [w for w in clean.split() if len(w) >= 3]
+    return dict(sorted(Counter(words).items()))
 
 if __name__ == '__main__':
-    q1('This laptop is fast! Is it worth it? Yes, this laptop is very fast.')
+    print(count_words('This laptop is fast! Is it worth it? Yes, this laptop is very fast.'))
